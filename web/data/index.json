@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T14:04:30Z",
-  "source_generated_at": "2026-11-30T13:00:27Z",
+  "checked_at": "2026-11-30T15:12:59Z",
+  "source_generated_at": "2026-11-30T14:40:16Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -84,9 +84,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-13T21:09:37Z",
-      "change_type": "Regular text update",
-      "update": "Need help? section – updated mission coordinates",
+      "updated_at": "2026-11-30T14:36:10Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/anguilla"
     },
     {
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "AI",
+      "name": "Anguilla",
+      "detected_at": "2026-11-30T15:12:59Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-13T21:09:37Z",
+        "update": "Need help? section – updated mission coordinates",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-30T14:36:10Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "HR",
       "name": "Croatia",
