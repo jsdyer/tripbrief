@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T20:15:18Z",
-  "source_generated_at": "2026-11-30T19:02:48Z",
+  "checked_at": "2026-11-30T21:11:26Z",
+  "source_generated_at": "2026-11-30T21:00:23Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -744,9 +744,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-12T12:29:26Z",
-      "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "updated_at": "2026-11-30T20:41:03Z",
+      "change_type": "Regular text update",
+      "update": "Need help? section – updated information on emergency services",
       "url": "https://travel.gc.ca/destinations/egypt"
     },
     {
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "detected_at": "2026-11-30T21:11:26Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-12T12:29:26Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-30T20:41:03Z",
+        "update": "Need help? section – updated information on emergency services",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "AR",
       "name": "Argentina",
