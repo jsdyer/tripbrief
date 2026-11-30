@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-11-30T09:09:13Z",
-  "source_generated_at": "2026-11-27T21:00:18Z",
+  "checked_at": "2026-11-30T10:12:45Z",
+  "source_generated_at": "2026-11-30T10:00:18Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -24,9 +24,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-10-15T19:47:04Z",
-      "change_type": "Regular text update",
-      "update": "Safety and security – added information on demonstrations in Tirana",
+      "updated_at": "2026-11-30T09:51:42Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/albania"
     },
     {
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "AL",
+      "name": "Albania",
+      "detected_at": "2026-11-30T10:12:45Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-10-15T19:47:04Z",
+        "update": "Safety and security – added information on demonstrations in Tirana",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-30T09:51:42Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "SG",
       "name": "Singapore",
