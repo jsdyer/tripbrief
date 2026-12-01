@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-01T14:10:41Z",
-  "source_generated_at": "2026-12-01T12:20:19Z",
+  "checked_at": "2026-12-01T15:03:40Z",
+  "source_generated_at": "2026-12-01T14:40:21Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -2244,9 +2244,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-27T20:59:53Z",
+      "updated_at": "2026-12-01T14:27:11Z",
       "change_type": "Regular text update",
-      "update": "Editorial change",
+      "update": "Entry and exit requirements section – updated information on visas",
       "url": "https://travel.gc.ca/destinations/singapore"
     },
     {
@@ -2616,7 +2616,7 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-12-01T11:28:22Z",
+      "updated_at": "2026-12-01T14:19:42Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/ukraine"
@@ -2767,6 +2767,50 @@
     }
   ],
   "changes": [
+    {
+      "code": "SG",
+      "name": "Singapore",
+      "detected_at": "2026-12-01T15:03:40Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-27T20:59:53Z",
+        "update": "Editorial change",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T14:27:11Z",
+        "update": "Entry and exit requirements section – updated information on visas",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "UA",
+      "name": "Ukraine",
+      "detected_at": "2026-12-01T15:03:40Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T11:28:22Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T14:19:42Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "AE",
       "name": "United Arab Emirates",
@@ -4919,50 +4963,6 @@
         "regional": true,
         "advisory": "Exercise a high degree of caution (with regional advisories)",
         "updated_at": "2026-11-30T15:17:36Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "RS",
-      "name": "Serbia",
-      "detected_at": "2026-11-30T16:16:35Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": true,
-        "advisory": "Exercise normal security precautions (with regional advisories)",
-        "updated_at": "2026-11-27T12:47:00Z",
-        "update": "Safety and security section – removed information on parliamentary elections",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 0,
-        "regional": true,
-        "advisory": "Exercise normal security precautions (with regional advisories)",
-        "updated_at": "2026-11-30T15:19:22Z",
-        "update": "Safety and security section – removed information on parliamentary elections",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "AI",
-      "name": "Anguilla",
-      "detected_at": "2026-11-30T15:12:59Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-13T21:09:37Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-30T14:36:10Z",
         "update": "Editorial change",
         "change_type": "Editorial change"
       }
