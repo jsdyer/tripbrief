@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-01T10:17:08Z",
-  "source_generated_at": "2026-12-01T09:21:05Z",
+  "checked_at": "2026-12-01T11:18:47Z",
+  "source_generated_at": "2026-12-01T11:02:06Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -672,9 +672,9 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-11-30T18:42:39Z",
+      "updated_at": "2026-12-01T10:00:53Z",
       "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/congo-kinshasa"
     },
     {
@@ -684,9 +684,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-10-13T09:06:55Z",
-      "change_type": "Regular text update",
-      "update": "Laws and culture section – updated information on covering your face in public places",
+      "updated_at": "2026-12-01T10:01:59Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/denmark"
     },
     {
@@ -708,9 +708,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-13T21:13:54Z",
-      "change_type": "Regular text update",
-      "update": "Need help? section – updated mission coordinates",
+      "updated_at": "2026-12-01T10:03:20Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/dominica"
     },
     {
@@ -720,9 +720,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-11-19T16:11:51Z",
+      "updated_at": "2026-12-01T10:05:00Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/dominican-republic"
     },
     {
@@ -744,9 +744,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-30T20:41:03Z",
-      "change_type": "Regular text update",
-      "update": "Need help? section – updated information on emergency services",
+      "updated_at": "2026-12-01T10:06:20Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/egypt"
     },
     {
@@ -768,9 +768,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-09-24T12:53:33Z",
+      "updated_at": "2026-12-01T10:08:17Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/equatorial-guinea"
     },
     {
@@ -792,9 +792,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-27T15:08:41Z",
-      "change_type": "Regular text update",
-      "update": "Entry and exit requirements section – added information on border crossings with Russia, removed information on vehicles registered in Belarus or Russia",
+      "updated_at": "2026-12-01T10:10:25Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/estonia"
     },
     {
@@ -828,9 +828,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-09-24T12:53:33Z",
+      "updated_at": "2026-12-01T10:11:55Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/falkland-islands"
     },
     {
@@ -852,9 +852,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-09-24T12:53:33Z",
+      "updated_at": "2026-12-01T10:13:02Z",
       "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/finland"
     },
     {
@@ -864,9 +864,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-11-25T17:03:46Z",
-      "change_type": "Regular text update",
-      "update": "Need help? section – updated mission coordinates",
+      "updated_at": "2026-12-01T10:14:35Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/france"
     },
     {
@@ -924,7 +924,7 @@
       "level": 0,
       "regional": true,
       "advisory": "Exercise normal security precautions (with regional advisories)",
-      "updated_at": "2026-09-24T15:19:55Z",
+      "updated_at": "2026-12-01T10:16:29Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/georgia"
@@ -936,9 +936,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-11-20T12:22:14Z",
+      "updated_at": "2026-12-01T10:17:38Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/germany"
     },
     {
@@ -1008,9 +1008,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-02T15:02:14Z",
+      "updated_at": "2026-12-01T10:18:37Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/guadeloupe"
     },
     {
@@ -1080,9 +1080,9 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-10-30T11:58:38Z",
+      "updated_at": "2026-12-01T10:19:49Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/haiti"
     },
     {
@@ -1116,9 +1116,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-10T12:37:48Z",
+      "updated_at": "2026-12-01T10:20:53Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/hungary"
     },
     {
@@ -1128,9 +1128,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-09-24T12:53:34Z",
+      "updated_at": "2026-12-01T10:22:14Z",
       "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/iceland"
     },
     {
@@ -1176,7 +1176,7 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-10-06T13:31:28Z",
+      "updated_at": "2026-12-01T10:24:33Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/iraq"
@@ -1188,9 +1188,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-17T11:57:35Z",
-      "change_type": "Regular text update",
-      "update": "Safety and security section – removed information on enhanced security measures during high level events",
+      "updated_at": "2026-12-01T10:53:02Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/ireland"
     },
     {
@@ -1200,9 +1200,9 @@
       "level": 2,
       "regional": true,
       "advisory": "Avoid non-essential travel (with regional advisories)",
-      "updated_at": "2026-11-19T12:09:07Z",
+      "updated_at": "2026-12-01T10:25:44Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/israel-and-palestine"
     },
     {
@@ -1212,9 +1212,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-10-27T12:30:11Z",
-      "change_type": "Regular text update",
-      "update": "Safety and security section – added information on demonstrations",
+      "updated_at": "2026-12-01T10:26:39Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/italy"
     },
     {
@@ -1224,9 +1224,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-11-13T20:31:12Z",
-      "change_type": "Regular text update",
-      "update": "Need help? section – updated mission coordinates",
+      "updated_at": "2026-12-01T10:28:05Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/jamaica"
     },
     {
@@ -1248,9 +1248,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-10-28T18:48:49Z",
-      "change_type": "Regular text update",
-      "update": "Safety and security section – removed information on a shooting in Karak Governorate",
+      "updated_at": "2026-12-01T10:29:00Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/jordan"
     },
     {
@@ -1296,9 +1296,9 @@
       "level": 0,
       "regional": true,
       "advisory": "Exercise normal security precautions (with regional advisories)",
-      "updated_at": "2026-09-24T12:53:34Z",
+      "updated_at": "2026-12-01T10:30:02Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/kosovo"
     },
     {
@@ -1308,9 +1308,9 @@
       "level": 2,
       "regional": true,
       "advisory": "Avoid non-essential travel (with regional advisories)",
-      "updated_at": "2026-10-26T11:56:56Z",
+      "updated_at": "2026-12-01T10:31:11Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/kuwait"
     },
     {
@@ -1344,9 +1344,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-10-14T13:05:55Z",
+      "updated_at": "2026-12-01T10:32:23Z",
       "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/latvia"
     },
     {
@@ -1356,9 +1356,9 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-11-19T14:24:42Z",
-      "change_type": "Regular text update",
-      "update": "Need help? section – updated the address and contact information for the Embassy of Canada to Lebanon, in Beirut",
+      "updated_at": "2026-12-01T10:33:39Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/lebanon"
     },
     {
@@ -1392,7 +1392,7 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-10-06T13:33:28Z",
+      "updated_at": "2026-12-01T10:34:59Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/libya"
@@ -1404,9 +1404,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-09-24T12:53:34Z",
+      "updated_at": "2026-12-01T10:36:42Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/liechtenstein"
     },
     {
@@ -1740,7 +1740,7 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-11-23T15:44:43Z",
+      "updated_at": "2026-12-01T10:38:46Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/netherlands"
@@ -1836,9 +1836,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-10-14T13:05:55Z",
+      "updated_at": "2026-12-01T10:39:44Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/north-macedonia"
     },
     {
@@ -1860,9 +1860,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-10-19T11:07:13Z",
+      "updated_at": "2026-12-01T10:43:00Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/norway"
     },
     {
@@ -1872,9 +1872,9 @@
       "level": 2,
       "regional": false,
       "advisory": "Avoid non-essential travel",
-      "updated_at": "2026-09-24T12:53:35Z",
+      "updated_at": "2026-12-01T10:46:03Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/oman"
     },
     {
@@ -1968,9 +1968,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-10-14T13:05:55Z",
+      "updated_at": "2026-12-01T10:47:37Z",
       "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/poland"
     },
     {
@@ -1980,7 +1980,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-13T15:42:31Z",
+      "updated_at": "2026-12-01T10:48:50Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/portugal"
@@ -1992,9 +1992,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-13T20:30:57Z",
-      "change_type": "Regular text update",
-      "update": "Need help? section – updated mission coordinates",
+      "updated_at": "2026-12-01T10:50:04Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/puerto-rico"
     },
     {
@@ -2004,9 +2004,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-10-14T19:17:17Z",
-      "change_type": "National advisory removed",
-      "update": "Risk level section – Exercise a high degree of caution in Qatar; Safety and security section – updated information on tensions in the Middle East",
+      "updated_at": "2026-12-01T10:51:47Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/qatar"
     },
     {
@@ -2016,9 +2016,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-30T18:42:39Z",
+      "updated_at": "2026-12-01T10:54:04Z",
       "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/congo-brazzaville"
     },
     {
@@ -2028,9 +2028,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-10-26T12:14:38Z",
+      "updated_at": "2026-12-01T10:56:49Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/romania"
     },
     {
@@ -2040,9 +2040,9 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-11-19T15:40:45Z",
-      "change_type": "Regular text update",
-      "update": "Entry and exit requirements section – updated information on land border crossings",
+      "updated_at": "2026-12-01T10:57:57Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/russia"
     },
     {
@@ -2052,7 +2052,7 @@
       "level": 0,
       "regional": true,
       "advisory": "Exercise normal security precautions (with regional advisories)",
-      "updated_at": "2026-11-27T15:38:58Z",
+      "updated_at": "2026-12-01T10:59:10Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/rwanda"
@@ -2064,9 +2064,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-09-24T12:53:35Z",
+      "updated_at": "2026-12-01T10:55:29Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/reunion"
     },
     {
@@ -2767,6 +2767,908 @@
     }
   ],
   "changes": [
+    {
+      "code": "CD",
+      "name": "Democratic Republic of Congo (Kinshasa)",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-11-30T18:42:39Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T10:00:53Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "CG",
+      "name": "Republic of Congo (Brazzaville)",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-30T18:42:39Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-01T10:54:04Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "DE",
+      "name": "Germany",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-11-20T12:22:14Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:17:38Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "DK",
+      "name": "Denmark",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-10-13T09:06:55Z",
+        "update": "Laws and culture section – updated information on covering your face in public places",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:01:59Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "DM",
+      "name": "Dominica",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-13T21:13:54Z",
+        "update": "Need help? section – updated mission coordinates",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:03:20Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "DO",
+      "name": "Dominican Republic",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-11-19T16:11:51Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:05:00Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "EE",
+      "name": "Estonia",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-27T15:08:41Z",
+        "update": "Entry and exit requirements section – added information on border crossings with Russia, removed information on vehicles registered in Belarus or Russia",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:10:25Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "EG",
+      "name": "Egypt",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-30T20:41:03Z",
+        "update": "Need help? section – updated information on emergency services",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-01T10:06:20Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "FI",
+      "name": "Finland",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-09-24T12:53:33Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:13:02Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "FK",
+      "name": "Falkland Islands",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-09-24T12:53:33Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:11:55Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-11-25T17:03:46Z",
+        "update": "Need help? section – updated mission coordinates",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:14:35Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "GE",
+      "name": "Georgia",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-09-24T15:19:55Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-12-01T10:16:29Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "GP",
+      "name": "Guadeloupe",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-02T15:02:14Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:18:37Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "GQ",
+      "name": "Equatorial Guinea",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-09-24T12:53:33Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:08:17Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "HT",
+      "name": "Haiti",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-10-30T11:58:38Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T10:19:49Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "HU",
+      "name": "Hungary",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-10T12:37:48Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:20:53Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "IE",
+      "name": "Ireland",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-17T11:57:35Z",
+        "update": "Safety and security section – removed information on enhanced security measures during high level events",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:53:02Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "IL",
+      "name": "Israel and Palestine",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2026-11-19T12:09:07Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2026-12-01T10:25:44Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "IQ",
+      "name": "Iraq",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-10-06T13:31:28Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T10:24:33Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-09-24T12:53:34Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:22:14Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "IT",
+      "name": "Italy",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-10-27T12:30:11Z",
+        "update": "Safety and security section – added information on demonstrations",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:26:39Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "JM",
+      "name": "Jamaica",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-11-13T20:31:12Z",
+        "update": "Need help? section – updated mission coordinates",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:28:05Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-10-28T18:48:49Z",
+        "update": "Safety and security section – removed information on a shooting in Karak Governorate",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-01T10:29:00Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2026-10-26T11:56:56Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2026-12-01T10:31:11Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-11-19T14:24:42Z",
+        "update": "Need help? section – updated the address and contact information for the Embassy of Canada to Lebanon, in Beirut",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T10:33:39Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "LI",
+      "name": "Liechtenstein",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-09-24T12:53:34Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:36:42Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "LV",
+      "name": "Latvia",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-10-14T13:05:55Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:32:23Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-10-06T13:33:28Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T10:34:59Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "MK",
+      "name": "North Macedonia",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-10-14T13:05:55Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:39:44Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "NL",
+      "name": "Netherlands",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-11-23T15:44:43Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:38:46Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "NO",
+      "name": "Norway",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-10-19T11:07:13Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:43:00Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2026-09-24T12:53:35Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2026-12-01T10:46:03Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "PL",
+      "name": "Poland",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-10-14T13:05:55Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:47:37Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-13T20:30:57Z",
+        "update": "Need help? section – updated mission coordinates",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:50:04Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "PT",
+      "name": "Portugal",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-13T15:42:31Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:48:50Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-10-14T19:17:17Z",
+        "update": "Risk level section – Exercise a high degree of caution in Qatar; Safety and security section – updated information on tensions in the Middle East",
+        "change_type": "National advisory removed"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:51:47Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "RE",
+      "name": "Réunion",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-09-24T12:53:35Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:55:29Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "RO",
+      "name": "Romania",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-10-26T12:14:38Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:56:49Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "RU",
+      "name": "Russia",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-11-19T15:40:45Z",
+        "update": "Entry and exit requirements section – updated information on land border crossings",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T10:57:57Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "RW",
+      "name": "Rwanda",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-11-27T15:38:58Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-12-01T10:59:10Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "XK",
+      "name": "Kosovo",
+      "detected_at": "2026-12-01T11:18:47Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-09-24T12:53:34Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-12-01T10:30:02Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "CU",
       "name": "Cuba",
@@ -4062,336 +4964,6 @@
         "advisory": "Exercise normal security precautions (with regional advisories)",
         "updated_at": "2026-11-27T12:47:00Z",
         "update": "Safety and security section – removed information on parliamentary elections",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "GY",
-      "name": "Guyana",
-      "detected_at": "2026-11-26T22:10:39Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-26T13:05:22Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-26T21:20:14Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "BF",
-      "name": "Burkina Faso",
-      "detected_at": "2026-11-26T20:10:37Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-10-14T12:49:23Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-11-26T19:44:16Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "TT",
-      "name": "Trinidad and Tobago",
-      "detected_at": "2026-11-26T17:07:33Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-11-13T20:27:11Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-11-26T16:27:32Z",
-        "update": "Safety and Security section – updated information on 2SLGBTQI+ persons",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "GY",
-      "name": "Guyana",
-      "detected_at": "2026-11-26T14:08:16Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-26T12:16:13Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-26T13:05:22Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "GY",
-      "name": "Guyana",
-      "detected_at": "2026-11-26T13:09:30Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-25T16:01:08Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-26T12:16:13Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "AF",
-      "name": "Afghanistan",
-      "detected_at": "2026-11-25T20:05:24Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-10-14T11:01:50Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-11-25T19:19:24Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "AS",
-      "name": "American Samoa",
-      "detected_at": "2026-11-25T19:06:55Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-23T17:57:58Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-25T18:35:03Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "GM",
-      "name": "Gambia, The",
-      "detected_at": "2026-11-25T19:06:55Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-10-13T20:13:03Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-25T18:47:09Z",
-        "update": "Safety and security section – added information on general elections",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "CZ",
-      "name": "Czechia",
-      "detected_at": "2026-11-25T17:29:48Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-10-14T13:05:55Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-25T16:39:02Z",
-        "update": "Safety and security section – updated information on crime",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "FR",
-      "name": "France",
-      "detected_at": "2026-11-25T17:29:48Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-25T15:18:42Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-25T17:03:46Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "GY",
-      "name": "Guyana",
-      "detected_at": "2026-11-25T17:29:48Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-25T13:48:17Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-25T16:01:08Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "FR",
-      "name": "France",
-      "detected_at": "2026-11-25T16:07:21Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-23T09:35:52Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-25T15:18:42Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "SS",
-      "name": "South Sudan",
-      "detected_at": "2026-11-25T15:10:22Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-10-02T18:02:37Z",
-        "update": "No change summary provided in the official index.",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-11-25T14:39:16Z",
-        "update": "Safety and security section – updated information on the political situation",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "GY",
-      "name": "Guyana",
-      "detected_at": "2026-11-25T14:10:33Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-24T19:53:16Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-25T13:48:17Z",
-        "update": "Need help? section – updated mission coordinates",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "AU",
-      "name": "Australia",
-      "detected_at": "2026-11-25T13:06:37Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-02T11:56:00Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-25T12:47:43Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
         "change_type": "Regular text update"
       }
     }
