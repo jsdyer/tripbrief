@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-01T09:09:13Z",
-  "source_generated_at": "2026-12-01T09:00:47Z",
+  "checked_at": "2026-12-01T10:17:08Z",
+  "source_generated_at": "2026-12-01T09:21:05Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -564,9 +564,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-09-24T12:53:33Z",
+      "updated_at": "2026-12-01T09:01:48Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/comoros"
     },
     {
@@ -600,9 +600,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-30T12:52:57Z",
+      "updated_at": "2026-12-01T09:03:19Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/croatia"
     },
     {
@@ -612,7 +612,7 @@
       "level": 2,
       "regional": false,
       "advisory": "Avoid non-essential travel",
-      "updated_at": "2026-11-12T17:46:25Z",
+      "updated_at": "2026-12-01T09:04:32Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/cuba"
@@ -636,7 +636,7 @@
       "level": 0,
       "regional": true,
       "advisory": "Exercise normal security precautions (with regional advisories)",
-      "updated_at": "2026-09-29T18:20:58Z",
+      "updated_at": "2026-12-01T09:06:01Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/cyprus"
@@ -648,9 +648,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-25T16:39:02Z",
-      "change_type": "Regular text update",
-      "update": "Safety and security section – updated information on crime",
+      "updated_at": "2026-12-01T09:07:22Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/czechia"
     },
     {
@@ -2100,9 +2100,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-09-24T12:53:35Z",
+      "updated_at": "2026-12-01T09:00:49Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/saint-martin"
     },
     {
@@ -2767,6 +2767,138 @@
     }
   ],
   "changes": [
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "detected_at": "2026-12-01T10:17:08Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2026-11-12T17:46:25Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2026-12-01T09:04:32Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "CY",
+      "name": "Cyprus",
+      "detected_at": "2026-12-01T10:17:08Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-09-29T18:20:58Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-12-01T09:06:01Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "detected_at": "2026-12-01T10:17:08Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-25T16:39:02Z",
+        "update": "Safety and security section – updated information on crime",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T09:07:22Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "HR",
+      "name": "Croatia",
+      "detected_at": "2026-12-01T10:17:08Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-30T12:52:57Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T09:03:19Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "KM",
+      "name": "Comoros",
+      "detected_at": "2026-12-01T10:17:08Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-09-24T12:53:33Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T09:01:48Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "MF",
+      "name": "Saint Martin",
+      "detected_at": "2026-12-01T10:17:08Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-09-24T12:53:35Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T09:00:49Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "BI",
       "name": "Burundi",
