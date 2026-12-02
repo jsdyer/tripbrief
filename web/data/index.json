@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T17:43:31Z",
-  "source_generated_at": "2026-12-02T17:20:17Z",
+  "checked_at": "2026-12-02T19:17:43Z",
+  "source_generated_at": "2026-12-02T18:40:51Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -2652,7 +2652,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-11-27T20:35:14Z",
+      "updated_at": "2026-12-02T18:37:23Z",
       "change_type": "Regular text update",
       "update": "Laws and culture section – added information on cashing and depositing Canadian cheques",
       "url": "https://travel.gc.ca/destinations/united-states"
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "US",
+      "name": "United States",
+      "detected_at": "2026-12-02T19:17:43Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-11-27T20:35:14Z",
+        "update": "Laws and culture section – added information on cashing and depositing Canadian cheques",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-02T18:37:23Z",
+        "update": "Laws and culture section – added information on cashing and depositing Canadian cheques",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "MX",
       "name": "Mexico",
@@ -4940,28 +4962,6 @@
         "level": 3,
         "regional": false,
         "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "TD",
-      "name": "Chad",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 2,
-        "regional": true,
-        "advisory": "Avoid non-essential travel (with regional advisories)",
-        "updated_at": "2026-11-02T14:38:51Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 2,
-        "regional": true,
-        "advisory": "Avoid non-essential travel (with regional advisories)",
         "updated_at": "2026-12-01T15:53:27Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
