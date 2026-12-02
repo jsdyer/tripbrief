@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T15:07:40Z",
-  "source_generated_at": "2026-12-02T14:20:32Z",
+  "checked_at": "2026-12-02T16:08:31Z",
+  "source_generated_at": "2026-12-02T15:41:52Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -96,9 +96,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-11-23T18:35:18Z",
+      "updated_at": "2026-12-02T15:33:55Z",
       "change_type": "Editorial change",
-      "update": "Editorial change",
+      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
       "url": "https://travel.gc.ca/destinations/antarctica"
     },
     {
@@ -864,7 +864,7 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-12-01T10:14:35Z",
+      "updated_at": "2026-12-02T15:35:50Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/france"
@@ -878,7 +878,7 @@
       "advisory": "Exercise normal security precautions",
       "updated_at": "2026-12-01T20:12:42Z",
       "change_type": "Regular text update",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Health - Information on polio removed",
       "url": "https://travel.gc.ca/destinations/french-guiana"
     },
     {
@@ -2767,6 +2767,72 @@
     }
   ],
   "changes": [
+    {
+      "code": "AQ",
+      "name": "Antarctica",
+      "detected_at": "2026-12-02T16:08:31Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-11-23T18:35:18Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-02T15:33:55Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "FR",
+      "name": "France",
+      "detected_at": "2026-12-02T16:08:31Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:14:35Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-02T15:35:50Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "GF",
+      "name": "French Guiana",
+      "detected_at": "2026-12-02T16:08:31Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T20:12:42Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T20:12:42Z",
+        "update": "Health - Information on polio removed",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "BW",
       "name": "Botswana",
@@ -4897,72 +4963,6 @@
         "regional": true,
         "advisory": "Exercise a high degree of caution (with regional advisories)",
         "updated_at": "2026-12-01T15:53:28Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "YE",
-      "name": "Yemen",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-10-13T19:16:11Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "ZM",
-      "name": "Zambia",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": true,
-        "advisory": "Exercise normal security precautions (with regional advisories)",
-        "updated_at": "2026-10-13T19:13:11Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 0,
-        "regional": true,
-        "advisory": "Exercise normal security precautions (with regional advisories)",
-        "updated_at": "2026-12-01T15:53:28Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "AU",
-      "name": "Australia",
-      "detected_at": "2026-12-01T16:04:07Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-30T11:28:32Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-12-01T15:34:55Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
       }
