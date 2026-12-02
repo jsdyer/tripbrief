@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T17:18:06Z",
-  "source_generated_at": "2026-12-02T16:20:37Z",
+  "checked_at": "2026-12-02T17:43:31Z",
+  "source_generated_at": "2026-12-02T17:20:17Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -1584,7 +1584,7 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-18T21:05:16Z",
+      "updated_at": "2026-12-02T17:02:47Z",
       "change_type": "Editorial change",
       "update": "Editorial change.",
       "url": "https://travel.gc.ca/destinations/mexico"
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "detected_at": "2026-12-02T17:43:31Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-18T21:05:16Z",
+        "update": "Editorial change.",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-02T17:02:47Z",
+        "update": "Editorial change.",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "CR",
       "name": "Costa Rica",
@@ -4941,28 +4963,6 @@
         "regional": true,
         "advisory": "Avoid non-essential travel (with regional advisories)",
         "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "TG",
-      "name": "Togo",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-10-13T20:08:37Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:53:28Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
       }
