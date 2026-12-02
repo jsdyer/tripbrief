@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T16:08:31Z",
-  "source_generated_at": "2026-12-02T15:41:52Z",
+  "checked_at": "2026-12-02T17:18:06Z",
+  "source_generated_at": "2026-12-02T16:20:37Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -588,7 +588,7 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-12-01T11:42:03Z",
+      "updated_at": "2026-12-02T16:09:11Z",
       "change_type": "Editorial change",
       "update": "Health – editorial change",
       "url": "https://travel.gc.ca/destinations/costa-rica"
@@ -2768,6 +2768,28 @@
   ],
   "changes": [
     {
+      "code": "CR",
+      "name": "Costa Rica",
+      "detected_at": "2026-12-02T17:18:06Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T11:42:03Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-02T16:09:11Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
       "code": "AQ",
       "name": "Antarctica",
       "detected_at": "2026-12-02T16:08:31Z",
@@ -4934,28 +4956,6 @@
         "advisory": "Exercise a high degree of caution (with regional advisories)",
         "updated_at": "2026-10-13T20:08:37Z",
         "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:53:28Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "TZ",
-      "name": "Tanzania",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-10-30T14:30:01Z",
-        "update": "Safety and security – removed information on demonstrations",
         "change_type": "Regular text update"
       },
       "after": {
