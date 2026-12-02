@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T12:05:15Z",
-  "source_generated_at": "2026-12-01T21:20:16Z",
+  "checked_at": "2026-12-02T13:05:37Z",
+  "source_generated_at": "2026-12-02T12:20:46Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -36,9 +36,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-12-01T20:37:48Z",
+      "updated_at": "2026-12-02T12:04:58Z",
       "change_type": "Regular text update",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Health - Travel health notice for polio added",
       "url": "https://travel.gc.ca/destinations/algeria"
     },
     {
@@ -228,7 +228,7 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-10-26T18:56:11Z",
+      "updated_at": "2026-12-02T12:03:51Z",
       "change_type": "Regular text update",
       "update": "Natural disasters and climate section – added information on El Niño",
       "url": "https://travel.gc.ca/destinations/bangladesh"
@@ -648,7 +648,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-01T09:07:22Z",
+      "updated_at": "2026-12-02T12:05:35Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/czechia"
@@ -1632,7 +1632,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-10-09T12:52:27Z",
+      "updated_at": "2026-12-02T12:04:33Z",
       "change_type": "Regular text update",
       "update": "Natural disasters and climate section – added information on El Niño",
       "url": "https://travel.gc.ca/destinations/mongolia"
@@ -2767,6 +2767,94 @@
     }
   ],
   "changes": [
+    {
+      "code": "BD",
+      "name": "Bangladesh",
+      "detected_at": "2026-12-02T13:05:37Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-10-26T18:56:11Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-02T12:03:51Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "CZ",
+      "name": "Czechia",
+      "detected_at": "2026-12-02T13:05:37Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T09:07:22Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-02T12:05:35Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "DZ",
+      "name": "Algeria",
+      "detected_at": "2026-12-02T13:05:37Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-01T20:37:48Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-02T12:04:58Z",
+        "update": "Health - Travel health notice for polio added",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "MN",
+      "name": "Mongolia",
+      "detected_at": "2026-12-02T13:05:37Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-10-09T12:52:27Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-02T12:04:33Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "AF",
       "name": "Afghanistan",
@@ -4876,94 +4964,6 @@
         "advisory": "Exercise a high degree of caution (with regional advisories)",
         "updated_at": "2026-12-01T15:39:33Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "UG",
-      "name": "Uganda",
-      "detected_at": "2026-12-01T16:04:07Z",
-      "kind": "updated",
-      "before": {
-        "level": 2,
-        "regional": true,
-        "advisory": "Avoid non-essential travel (with regional advisories)",
-        "updated_at": "2026-11-27T15:10:35Z",
-        "update": "Risk level section – extended end date of Canadian border measures related to Ebola for travellers from Uganda; Entry and exit requirements section – added information on the East African Tourist Visa",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 2,
-        "regional": true,
-        "advisory": "Avoid non-essential travel (with regional advisories)",
-        "updated_at": "2026-12-01T15:37:19Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "ZW",
-      "name": "Zimbabwe",
-      "detected_at": "2026-12-01T16:04:07Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-10-13T19:11:31Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T15:36:08Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "SG",
-      "name": "Singapore",
-      "detected_at": "2026-12-01T15:03:40Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-11-27T20:59:53Z",
-        "update": "Editorial change",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-12-01T14:27:11Z",
-        "update": "Entry and exit requirements section – updated information on visas",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "UA",
-      "name": "Ukraine",
-      "detected_at": "2026-12-01T15:03:40Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T11:28:22Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T14:19:42Z",
-        "update": "Editorial change",
         "change_type": "Editorial change"
       }
     }
