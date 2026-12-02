@@ -18,7 +18,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "Global Affairs Canada advisory summaries are checked hourly. Your itinerary, notes and saved comparison stay on your device.",
+    "detail": "Global Affairs Canada advisory summaries are checked hourly. Your itinerary, notes and saved comparison stay on your device. Three reviewed tourist-entry summaries have a separate weekly section check.",
     "cadence": "Hourly",
     "probes": [
       {
@@ -34,7 +34,24 @@
           ],
           "unit": "destinations"
         }
+      },
+      {
+        "label": "Destination entry sections checked",
+        "url": "https://coolcode.ca/tripbrief/data/entry-requirements.json",
+        "path": [
+          "checked_at"
+        ],
+        "count_at": {
+          "path": [
+            "count"
+          ],
+          "unit": "reviewed destinations"
+        }
       }
     ]
+  },
+  "result_directory": {
+    "path": "entry/",
+    "title": "Destination entry requirements and returning to Canada"
   }
 }

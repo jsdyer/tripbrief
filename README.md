@@ -8,6 +8,7 @@ Search any of the 230 destinations in Global Affairs Canada's current index, inc
 Add destinations to your trip, set arrival/departure dates and write notes. The tab keeps these in memory until you explicitly save on this device or export a file. Loading a previously saved trip highlights changes from its saved advisory evidence. Export JSON for later editing, or a self-contained HTML brief to open offline and print to PDF. Delete the device copy separately from clearing the current tab.
 
 Advice is checked hourly and every destination links to its official page. The checked time, source edition and individual official update dates mean different things. The summary does not include all regional boundaries, entry rules or health advice. Dates organize your itinerary; they do not predict future conditions or determine visa eligibility. Review full official advice before departure and while travelling. Exported briefs can become outdated.
+All destination details and offline briefs link to the official entry and exit section and IRCC’s Canadian entry document route. France, Japan and Mexico also have independently dated short-stay summaries for regular Canadian passports.
 <!-- /coolcode:guide -->
 
 ## Development
@@ -43,3 +44,9 @@ No itinerary is uploaded. Save/load uses the browser's local storage only when r
 ## Integration
 
 tool.json declares the homepage card, guide, source and freshness probe. The hub owns its registry, sitemap, audit and Worker routing. Cloudflare needs only the existing /tripbrief/ route; no secret or additional backend is needed.
+
+## Destination entry and import routing
+
+[Entry directory](https://coolcode.ca/tripbrief/entry/) links every current destination to its Global Affairs Canada entry section. The France, Japan and Mexico pages cover regular Canadian passports and tourism. The official page’s update and the successful entry-section check are separate dates. The directory links to IRCC for Canadian entry documents, CFIA for personal food and AIRS, and Transport Canada for vehicle admissibility.
+
+The separate weekly entry collector verifies the entire normalized text of each reviewed destination section against its SHA-256 before advancing the date. A changed section needs editorial review against the current official page. Check the source text, update the summary and hash in `web/data/entry-requirements.json`, run `python scripts/entry_checks.py` and repeat the build and browser tests. The main advisory index retains its independent hourly cadence.

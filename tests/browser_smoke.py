@@ -64,6 +64,13 @@ def main():
                 page.screenshot(path=str(screenshots/'mobile.png'),full_page=True)
                 page.locator('#forget').click()
                 assert page.evaluate("localStorage.getItem('coolcode:tripbrief:trip')") is None
+                page.goto('http://127.0.0.1:'+str(server.server_port)+'/tripbrief/entry/japan/')
+                page.get_by_role('link',name='Open Japan in my trip planner').click()
+                expect(page.locator('#detail h2')).to_have_text('Japan')
+                expect(page.locator('#detail .entry-links')).to_contain_text('90 days')
+                expect(page.locator('#detail .entry-links a').first).to_have_attribute('href','https://travel.gc.ca/destinations/japan#entryexit')
+                expect(page.locator('#detail .entry-links a').last).to_have_attribute('href','https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html')
+                assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
                 assert not errors,errors
                 browser.close()
             print('Browser passed: catalogue, territories, dates, save/load, validated imports, safe offline export and mobile layout')

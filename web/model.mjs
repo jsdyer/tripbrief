@@ -54,7 +54,7 @@ export function offlineBrief(plan, now) {
   const rows = p.stops.map(s => '<section><h2>'+escapeHTML(s.snapshot.name)+'</h2><p><strong>'+escapeHTML(s.snapshot.advisory)+'</strong></p>'
     +'<p>Trip dates: '+escapeHTML(s.start ? s.start+' to '+s.end : 'Not entered')+'</p><p>Official update: '+escapeHTML(s.snapshot.updated_at)+'</p>'
     +'<p>'+escapeHTML(s.snapshot.update)+'</p>'+(s.snapshot.regional?'<p>Regional advisories exist. Read the official page for affected locations.</p>':'')
-    +'<p>Notes: '+escapeHTML(s.notes || 'None')+'</p><p><a href="'+escapeHTML(s.snapshot.url)+'">Official destination advice</a></p></section>').join('');
+    +'<p>Notes: '+escapeHTML(s.notes || 'None')+'</p><p><a href="'+escapeHTML(s.snapshot.url)+'">Official destination advice</a> · <a href="'+escapeHTML(s.snapshot.url)+'#entryexit">Current entry and exit requirements</a> · <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html">IRCC entry to Canada</a></p></section>').join('');
   return '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>'+escapeHTML(p.title||'Trip Brief')+'</title>'
     +'<style>body{font:17px/1.6 system-ui;max-width:900px;margin:40px auto;padding:0 20px;color:#182d35}section{border-top:1px solid #aab9bf;padding:15px 0;break-inside:avoid}a{color:#075a70}p{white-space:pre-wrap}@media print{body{margin:0;font-size:11pt}}</style>'
     +'<h1>'+escapeHTML(p.title||'Trip Brief')+'</h1><p>Exported '+escapeHTML(now)+'. Source last successfully checked '+escapeHTML(p.checked_at)+'.</p>'

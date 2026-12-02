@@ -1,0 +1,33 @@
+{
+  "count": 3,
+  "profiles": [
+    {
+      "code": "FR",
+      "name": "France",
+      "source": "https://travel.gc.ca/destinations/france",
+      "passport": "Keep at least three months of passport validity after your expected departure from the Schengen area.",
+      "visit": "For visa-free tourism, count all days spent in Schengen countries together. The limit is 90 days in a rolling 180-day period.",
+      "section_sha256": "07ce59d0e289e69fee7d4595205abcbc9f57acc9ee1d310f4f59d4e2e6cf823a",
+      "advisory_updated": "25 November 2026 12:03 ET"
+    },
+    {
+      "code": "JP",
+      "name": "Japan",
+      "source": "https://travel.gc.ca/destinations/japan",
+      "passport": "Your regular Canadian passport must cover the full length of the planned visit.",
+      "visit": "Canadians visiting as tourists can stay visa-free for up to 90 days. Different requirements apply to paid work, study and some business trips.",
+      "section_sha256": "51121d23dd49ac362720a5ae48a57f2ed3187420c9e014b689e2f34cdb841ddf",
+      "advisory_updated": "26 October 2026 10:39 ET"
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "source": "https://travel.gc.ca/destinations/mexico",
+      "passport": "Your regular Canadian passport must remain valid throughout the expected visit.",
+      "visit": "Tourists may visit visa-free for up to 180 days. The immigration officer decides the authorized stay at entry. Check the date or length you were granted.",
+      "section_sha256": "8eb5c85d51e69467f1b748570e650cf240dac50ef9767bfd50631b9d63e1c19e",
+      "advisory_updated": "18 November 2026 15:56 ET"
+    }
+  ],
+  "checked_at": "2026-12-02T08:56:23Z"
+}
