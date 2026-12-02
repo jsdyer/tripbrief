@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-02T14:04:50Z",
-  "source_generated_at": "2026-12-02T12:20:46Z",
+  "checked_at": "2026-12-02T15:07:40Z",
+  "source_generated_at": "2026-12-02T14:20:32Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -360,7 +360,7 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-10-14T12:32:51Z",
+      "updated_at": "2026-12-02T14:04:44Z",
       "change_type": "Regular text update",
       "update": "Natural disasters and climate section – added information on El Niño",
       "url": "https://travel.gc.ca/destinations/botswana"
@@ -1908,9 +1908,9 @@
       "level": 0,
       "regional": true,
       "advisory": "Exercise normal security precautions (with regional advisories)",
-      "updated_at": "2026-11-06T13:03:51Z",
+      "updated_at": "2026-12-02T14:14:51Z",
       "change_type": "Regular text update",
-      "update": "Natural disasters and climate section – updated information on the October 9 earthquake",
+      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
       "url": "https://travel.gc.ca/destinations/panama"
     },
     {
@@ -2762,11 +2762,77 @@
       "advisory": "Exercise a high degree of caution",
       "updated_at": "2026-12-01T20:18:21Z",
       "change_type": "Regular text update",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Health - Information on polio removed",
       "url": "https://travel.gc.ca/destinations/zimbabwe"
     }
   ],
   "changes": [
+    {
+      "code": "BW",
+      "name": "Botswana",
+      "detected_at": "2026-12-02T15:07:40Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-10-14T12:32:51Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-02T14:04:44Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "PA",
+      "name": "Panama",
+      "detected_at": "2026-12-02T15:07:40Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-11-06T13:03:51Z",
+        "update": "Natural disasters and climate section – updated information on the October 9 earthquake",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-12-02T14:14:51Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "ZW",
+      "name": "Zimbabwe",
+      "detected_at": "2026-12-02T15:07:40Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T20:18:21Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T20:18:21Z",
+        "update": "Health - Information on polio removed",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "BD",
       "name": "Bangladesh",
@@ -4897,72 +4963,6 @@
         "regional": false,
         "advisory": "Exercise normal security precautions",
         "updated_at": "2026-12-01T15:34:55Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "CU",
-      "name": "Cuba",
-      "detected_at": "2026-12-01T16:04:07Z",
-      "kind": "updated",
-      "before": {
-        "level": 2,
-        "regional": false,
-        "advisory": "Avoid non-essential travel",
-        "updated_at": "2026-12-01T09:04:32Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 2,
-        "regional": false,
-        "advisory": "Avoid non-essential travel",
-        "updated_at": "2026-12-01T15:04:42Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "ES",
-      "name": "Spain",
-      "detected_at": "2026-12-01T16:04:07Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T11:27:09Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T15:13:15Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "KE",
-      "name": "Kenya",
-      "detected_at": "2026-12-01T16:04:07Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-11-27T15:14:21Z",
-        "update": "Entry and exit requirements section – added information on the East African Tourist Visa",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:39:33Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
       }
