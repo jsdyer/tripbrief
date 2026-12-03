@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T19:49:15Z",
-  "source_generated_at": "2026-12-03T19:41:43Z",
+  "checked_at": "2026-12-03T21:11:17Z",
+  "source_generated_at": "2026-12-03T20:40:15Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -1056,9 +1056,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-30T18:39:45Z",
-      "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "updated_at": "2026-12-03T20:23:50Z",
+      "change_type": "Full TAA review",
+      "update": "Thorough review and update of the entire content",
       "url": "https://travel.gc.ca/destinations/guinea-bissau"
     },
     {
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "GW",
+      "name": "Guinea-Bissau",
+      "detected_at": "2026-12-03T21:11:17Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-30T18:39:45Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-03T20:23:50Z",
+        "update": "Thorough review and update of the entire content",
+        "change_type": "Full TAA review"
+      }
+    },
     {
       "code": "BJ",
       "name": "Benin",
@@ -4940,28 +4962,6 @@
         "level": 3,
         "regional": false,
         "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T15:53:28Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "MW",
-      "name": "Malawi",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-11-23T16:27:29Z",
-        "update": "Safety and security section – updated information on fuel shortages",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
         "updated_at": "2026-12-01T15:53:28Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
