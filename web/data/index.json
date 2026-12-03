@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-03T12:11:23Z",
-  "source_generated_at": "2026-12-03T11:40:41Z",
+  "checked_at": "2026-12-03T14:37:28Z",
+  "source_generated_at": "2026-12-03T14:20:43Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -2208,7 +2208,7 @@
       "level": 0,
       "regional": true,
       "advisory": "Exercise normal security precautions (with regional advisories)",
-      "updated_at": "2026-12-01T11:21:25Z",
+      "updated_at": "2026-12-03T14:05:02Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/serbia"
@@ -2664,7 +2664,7 @@
       "level": 0,
       "regional": true,
       "advisory": "Exercise normal security precautions (with regional advisories)",
-      "updated_at": "2026-10-13T19:28:59Z",
+      "updated_at": "2026-12-03T14:04:00Z",
       "change_type": "Regular text update",
       "update": "Natural disasters and climate section – added information on El Niño",
       "url": "https://travel.gc.ca/destinations/uruguay"
@@ -2767,6 +2767,50 @@
     }
   ],
   "changes": [
+    {
+      "code": "RS",
+      "name": "Serbia",
+      "detected_at": "2026-12-03T14:37:28Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-12-01T11:21:25Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-12-03T14:05:02Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "UY",
+      "name": "Uruguay",
+      "detected_at": "2026-12-03T14:37:28Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-10-13T19:28:59Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": true,
+        "advisory": "Exercise normal security precautions (with regional advisories)",
+        "updated_at": "2026-12-03T14:04:00Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "LA",
       "name": "Laos",
@@ -4918,50 +4962,6 @@
         "level": 2,
         "regional": false,
         "advisory": "Avoid non-essential travel",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "PK",
-      "name": "Pakistan",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-10-19T15:30:52Z",
-        "update": "Safety and security section – removed information on demonstrations",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "SD",
-      "name": "Sudan",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-11-30T18:32:44Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
         "updated_at": "2026-12-01T15:53:27Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
