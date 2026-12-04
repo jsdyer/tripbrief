@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-04T11:11:49Z",
-  "source_generated_at": "2026-12-03T20:40:15Z",
+  "checked_at": "2026-12-04T12:10:09Z",
+  "source_generated_at": "2026-12-04T11:40:25Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -14,7 +14,7 @@
       "advisory": "Avoid all travel",
       "updated_at": "2026-12-01T20:06:43Z",
       "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Health – editorial change",
       "url": "https://travel.gc.ca/destinations/afghanistan"
     },
     {
@@ -1884,9 +1884,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-12-01T20:06:43Z",
+      "updated_at": "2026-12-04T11:38:16Z",
       "change_type": "Editorial change",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Health – editorial change",
       "url": "https://travel.gc.ca/destinations/pakistan"
     },
     {
@@ -2767,6 +2767,50 @@
     }
   ],
   "changes": [
+    {
+      "code": "AF",
+      "name": "Afghanistan",
+      "detected_at": "2026-12-04T12:10:09Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T20:06:43Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T20:06:43Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "PK",
+      "name": "Pakistan",
+      "detected_at": "2026-12-04T12:10:09Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-01T20:06:43Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-04T11:38:16Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "GW",
       "name": "Guinea-Bissau",
@@ -4913,50 +4957,6 @@
         "updated_at": "2026-12-01T10:34:59Z",
         "update": "Editorial change",
         "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T15:53:28Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "MG",
-      "name": "Madagascar",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-10-13T14:58:42Z",
-        "update": "Health – editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T15:46:01Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "ML",
-      "name": "Mali",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-10-09T14:15:05Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
       },
       "after": {
         "level": 3,
