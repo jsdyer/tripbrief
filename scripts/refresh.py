@@ -6,6 +6,9 @@ import json
 from pathlib import Path
 import re
 import tempfile
+from http.client import IncompleteRead, RemoteDisconnected
+from time import sleep
+from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -100,20 +103,34 @@ def validate_public(data):
     return data
 
 
+def download():
+    request = Request(SOURCE, headers={"User-Agent": "TripBrief/1.0 (+https://coolcode.ca/tripbrief/)", "Accept": "application/json"})
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=45) as response:
+                raw = response.read(2_000_001)
+            if len(raw) > 2_000_000:
+                raise ValueError("Advisory index exceeds 2 MB")
+            return json.loads(raw)
+        except HTTPError as error:
+            if attempt == 2 or error.code not in (408, 500, 502, 503, 504) or error.headers.get("Retry-After"):
+                raise
+            reason = f"HTTP {error.code}"
+        except (TimeoutError, ConnectionError, IncompleteRead, RemoteDisconnected, URLError) as error:
+            if attempt == 2:
+                raise
+            reason = type(error).__name__
+        delay = (5, 15)[attempt]
+        print(f"Advisory download failed ({reason}). Retrying in {delay}s.", flush=True)
+        sleep(delay)
+
+
 def refresh(root=ROOT, fetch=None, now=None):
     config = json.loads((root / "config/source.json").read_text())
     if config.get("url") != SOURCE:
         raise ValueError("Use the reviewed official source URL")
+    document = download() if fetch is None else fetch(SOURCE)
     now = stamp(now or datetime.now(timezone.utc).isoformat())
-    if fetch is None:
-        request = Request(SOURCE, headers={"User-Agent": "TripBrief/1.0 (+https://coolcode.ca/tripbrief/)", "Accept": "application/json"})
-        with urlopen(request, timeout=45) as response:
-            raw = response.read(2_000_001)
-        if len(raw) > 2_000_000:
-            raise ValueError("Advisory index exceeds 2 MB")
-        document = json.loads(raw)
-    else:
-        document = fetch(SOURCE)
     generated, countries = normalize(document, config["minimum_records"])
     if generated > now or any(c["updated_at"] > now for c in countries):
         raise ValueError("Source reports a future timestamp")

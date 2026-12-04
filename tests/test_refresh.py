@@ -4,8 +4,11 @@ from pathlib import Path
 import sys
 import tempfile
 import unittest
+from io import BytesIO
+from unittest.mock import patch
+from urllib.error import HTTPError, URLError
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'scripts'))
-from refresh import normalize, refresh
+from refresh import download, normalize, refresh
 
 def source():
     return {'metadata': {'generated': {'timestamp': 1767225600}}, 'data': {'PT-20': {'country-iso': 'PT-20', 'has-content': 1, 'advisory-state': 0, 'has-regional-advisory': 1, 'date-published': {'asp': '2026-01-01T02:00:00+01:00'}, 'recent-updates-type': 'Update', 'eng': {'name': 'Azores', 'url-slug': 'azores', 'advisory-text': 'Take normal precautions', 'recent-updates': 'Entry information updated'}, 'fra': {'name': 'Açores'}}}}
@@ -43,3 +46,24 @@ class RefreshTests(unittest.TestCase):
         second=self.run_capture(doc,now='2026-01-03T00:00:00Z')
         self.assertEqual(len(second['changes']),1);self.assertEqual(second['changes'][0]['kind'],'updated')
         self.assertEqual(second['baseline_at'],first['baseline_at'])
+
+class DownloadTests(unittest.TestCase):
+    @patch('refresh.sleep')
+    @patch('refresh.urlopen')
+    def test_timeout_then_gateway_then_success(self, open_url, sleep):
+        open_url.side_effect = [URLError(TimeoutError()), HTTPError('url',502,'gateway',{},None),
+                                BytesIO(json.dumps(source()).encode())]
+        self.assertEqual(download(),source())
+        self.assertEqual([call.args[0] for call in sleep.call_args_list],[5,15])
+
+    @patch('refresh.sleep')
+    @patch('refresh.urlopen')
+    def test_bounded_retry_and_no_immediate_retry_on_refusal(self, open_url, sleep):
+        open_url.side_effect = TimeoutError()
+        with self.assertRaises(TimeoutError): download()
+        self.assertEqual(open_url.call_count,3)
+        for status, headers in [(403,{}),(429,{}),(503,{'Retry-After':'300'})]:
+            open_url.reset_mock()
+            open_url.side_effect = HTTPError('url',status,'stop',headers,None)
+            with self.assertRaises(HTTPError): download()
+            self.assertEqual(open_url.call_count,1)
