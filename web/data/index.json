@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-05T22:12:27Z",
-  "source_generated_at": "2026-12-04T21:40:19Z",
+  "checked_at": "2026-12-05T23:12:05Z",
+  "source_generated_at": "2026-12-05T23:00:22Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -1032,9 +1032,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-15T18:20:52Z",
+      "updated_at": "2026-12-05T22:55:47Z",
       "change_type": "Regular text update",
-      "update": "Safety and security – added information on a state of siege in the departments of Izabal and Zacapa",
+      "update": "Safety and security section – added information on a U.S. Security Alert",
       "url": "https://travel.gc.ca/destinations/guatemala"
     },
     {
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "GT",
+      "name": "Guatemala",
+      "detected_at": "2026-12-05T23:12:05Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-15T18:20:52Z",
+        "update": "Safety and security – added information on a state of siege in the departments of Izabal and Zacapa",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-05T22:55:47Z",
+        "update": "Safety and security section – added information on a U.S. Security Alert",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "ID",
       "name": "Indonesia",
@@ -4941,28 +4963,6 @@
         "regional": true,
         "advisory": "Avoid non-essential travel (with regional advisories)",
         "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "KE",
-      "name": "Kenya",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:39:33Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:53:28Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
       }
