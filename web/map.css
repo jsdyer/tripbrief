@@ -1,0 +1,38 @@
+.map-layout{display:grid;grid-template-columns:minmax(0,2.2fr) minmax(290px,1fr);gap:18px;align-items:start;margin:18px 0 28px}
+.map-panel{min-width:0;background:white;border:1px solid var(--line);border-radius:12px;padding:18px;margin-bottom:16px}
+.map-heading,.map-actions,.map-bar,#stop-links{display:flex;align-items:center;gap:.55rem;flex-wrap:wrap}
+.map-heading{justify-content:space-between;margin-bottom:12px}
+.map-heading h2,.map-panel h2{font-size:1.22rem;margin:0}
+.map-heading a,.map-source,.map-key,.map-actions,.map-readout{font-size:.85rem}
+.map-source,.map-key,.map-actions{color:#415966}
+.map-key,.map-source,.map-readout{margin:.55rem 0}
+.map-actions span{flex:1 1 200px}
+#legend{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+#legend button{display:grid;grid-template-columns:auto 1fr;align-content:center;column-gap:.45rem;text-align:left;padding:.55rem;font-size:.8rem;line-height:1.25}
+#legend strong{grid-column:2;font-size:1.05rem;margin-top:3px;font-variant-numeric:tabular-nums}
+#legend [aria-pressed=true]{background:#e1f0ee;box-shadow:inset 0 0 0 2px #17323f}
+.swatch,.hatch{display:inline-block;width:1rem;height:1rem;border-radius:3px;vertical-align:middle}
+.key-0{background:#328376}.key-1{background:#f1c24c}.key-2{background:#dc682a}.key-3{background:#922444}
+.hatch{background:repeating-linear-gradient(135deg,#425866 0 4px,white 4px 6px)}
+.map-bar{margin:.8rem 0;gap:.35rem}
+.map-bar select{flex:1 1 7rem;width:auto;max-width:17rem;padding:.5rem;font-weight:600}
+.map-bar button{min-width:42px;padding:.5rem}
+.atlas{display:block;width:100%;height:auto;aspect-ratio:2;background:#e6f2f6;border-radius:8px;box-shadow:inset 0 0 0 1px #c0d7dd;touch-action:pan-y}
+.atlas.zoomed{touch-action:none;cursor:grab}
+.atlas:focus-visible,.detail:focus-visible,.stop:focus-visible{outline:3px solid #a2640a;outline-offset:3px}
+.land,.meridian,.equator{stroke:white;stroke-width:.65;vector-effect:non-scaling-stroke}
+.meridian,.equator{stroke:#bed6de;stroke-width:.5}
+.equator{stroke-dasharray:6 4;stroke-width:1}
+.atlas .available,.pin{cursor:pointer}
+.available:hover .land,.land.chosen{stroke:#102b39;stroke-width:2}
+.map-readout{font-weight:650;min-height:1.55em}
+.detail{position:static;margin:0;min-width:0;overflow-wrap:anywhere}
+#trip-overview{max-width:920px}
+.countries{grid-template-columns:repeat(auto-fit,minmax(min(330px,100%),1fr));max-height:540px}
+#map,#detail,#list,.stop{scroll-margin-top:1rem}
+@media(max-width:1100px){#legend{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){.map-layout{grid-template-columns:minmax(0,1fr);gap:0}.map-panel{padding:12px}.detail{padding:16px}}
+@media(max-width:440px){.map-bar select{min-width:100%;max-width:none}.map-bar button{flex:1}.map-panel{padding:10px}.map-key{font-size:.81rem}.map-readout{min-height:3em}}
+
+.oceans{font:italic 15px Georgia,serif;letter-spacing:3px;fill:#4f7180}
+.map-name{fill:#142f40;stroke:white;paint-order:stroke;stroke-linejoin:round;font-weight:700}

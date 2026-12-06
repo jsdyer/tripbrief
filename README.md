@@ -3,7 +3,7 @@
 [Open Trip Brief](https://coolcode.ca/tripbrief/) · A private itinerary beside the current Canadian travel advisory index.
 
 <!-- coolcode:guide -->
-Search any of the 230 destinations in Global Affairs Canada's current index, including territories. Filter by advice level or regional advisories, then open a destination to read its latest published change and the full official advice.
+Explore the world map or search the destination list. Pick a colour to filter by Canada’s headline advice level. Stripes flag separate regional advice, so follow the official link for affected areas. Choose Caribbean or Europe to see small destinations more clearly. Add stops to see a numbered map in **My trip**.
 
 Add destinations to your trip, set arrival/departure dates and write notes. The tab keeps these in memory until you explicitly save on this device or export a file. Loading a previously saved trip highlights changes from its saved advisory evidence. Export JSON for later editing, or a self-contained HTML brief to open offline and print to PDF. Delete the device copy separately from clearing the current tab.
 
@@ -37,9 +37,19 @@ Edit config/source.json to change the checked record floor or retained-change li
 
 To extend the app, preserve official country/territory codes (including PT-20), regional flags, timezone-aware timestamps, input validation and the separation between checked and published dates. The collector does not scrape full destination advice.
 
+## Updating the local map
+
+[Explore the map](https://coolcode.ca/tripbrief/#map) or [locate the Azores](https://coolcode.ca/tripbrief/?destination=PT-20#map). Both maps use the same checked-in drawing. The hourly advisory capture supplies every level and regional flag at display time. A marker locates a destination approximately. It has no street or routing meaning. The list and the official links still work when map loading fails or a new code has no reviewed geometry. Short names can overlap at very small scales, so the text controls provide every choice. The offline HTML brief keeps the dated advice as text.
+
+The generalized outlines come from [Natural Earth 1:50m map units](https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson) and its breakaway/disputed areas layer, [public domain](https://www.naturalearthdata.com/about/terms-of-use/). The rectangular projection stretches high latitudes. Outlines are orientation aids and cannot determine territorial claims or the extent of a warning. Grey includes Canada, areas without a matching destination and places excluded by filters. The colour for a striped destination is its overall headline, even when specific regions carry a different warning.
+
+For an editorial geography update, download `ne_50m_admin_0_map_units.geojson` and `ne_50m_admin_0_breakaway_disputed_areas.geojson` from the versioned source above. In a separate Python environment with Shapely 2.1.2, run `python scripts/map_shapes.py ne_50m_admin_0_map_units.geojson ne_50m_admin_0_breakaway_disputed_areas.geojson`. The normal build needs neither Shapely nor a map service. The script checks both input hashes and verifies coverage against the current advisory codes. Review new codes and source changes before replacing the hashes. Commit the regenerated `web/data/map.json` and repeat the tests and publication steps above.
+
+Most joins use ISO_A2_EH. The script separates the Canary Islands and Azores, picks Bonaire from the Caribbean Netherlands and supplies an approximate Gibraltar point missing at this scale. It groups the West Bank and Gaza with the combined Israel and Palestine advice, places northern Cyprus with Cyprus and Somaliland with Somalia, and follows [Canada’s Ukraine advice](https://travel.gc.ca/destinations/ukraine) for Crimea. Always check the destination page for the specific places in your itinerary.
+
 ## Privacy and exports
 
-No itinerary is uploaded. Save/load uses the browser's local storage only when requested. JSON and HTML exports contain your notes and dated advisory evidence; store or share those files deliberately. Source links and the usual CoolCode visit counter make ordinary web requests. Clearing the tab and deleting its saved copy are separate actions. Imports are size limited, schema validated and rendered as text.
+The map makes no requests for tiles, geocoding or device location. Selecting places leaves the URL unchanged. No itinerary is uploaded. Save/load uses the browser's local storage only when requested. JSON and HTML exports contain your notes and dated advisory evidence; store or share those files deliberately. Source links and the usual CoolCode visit counter make ordinary web requests. Clearing the tab and deleting its saved copy are separate actions. Imports are size limited, schema validated and rendered as text.
 
 ## Integration
 

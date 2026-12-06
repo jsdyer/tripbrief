@@ -1,7 +1,53 @@
 import {LEVELS, visibleCountries, validateCountry, validatePlan, parseImport, changedFields, offlineBrief} from './model.mjs';
 const $ = id => document.getElementById(id);
 const KEY = 'coolcode:tripbrief:trip';
-let entryData;
+let entryData,worldMap,tripMap,matches=[];
+function selectDestination(code,locate=false){
+  selected=code;filters();detail();
+  if(locate)worldMap?.locate(code);
+  $('detail').focus({preventScroll:true});
+  if(matchMedia('(max-width:900px)').matches)$('detail').scrollIntoView({block:'start'});
+  else $('map').scrollIntoView({block:'nearest'});
+}
+function showStop(code){
+  const target=$('stop-'+code);
+  if(target){target.focus({preventScroll:true});target.scrollIntoView({block:'start'});}
+}
+function tripOverview(){
+  const codes=stops.map(s=>s.code);
+  $('trip-overview').hidden=!codes.length||!tripMap;
+  tripMap?.show(codes.map(country).filter(Boolean),'',codes);
+  $('stop-links').replaceChildren(...stops.map((s,i)=>button((i+1)+'. '+s.snapshot.name,()=>showStop(s.code))));
+}
+async function maps(){
+  try{
+    const [module,r]=await Promise.all([import('./map.mjs'),fetch('./data/map.json')]);
+    if(!r.ok)throw Error('Map unavailable');
+    const shapes=await r.json();
+    worldMap=module.createMap($('world-map'),shapes,LEVELS,code=>selectDestination(code));
+    tripMap=module.createMap($('trip-map'),shapes,LEVELS,showStop,true);
+    worldMap.show(matches,selected);if(selected)worldMap.locate(selected);
+    tripOverview();
+  }catch{
+    $('world-map').replaceChildren(node('p','The map could not load. Choose a destination in the list below.'));
+  }
+}
+function legend(){
+  const base=visibleCountries(data.countries,{query:$('search').value,regional:$('regional').checked});
+  if(!$('legend').children.length)LEVELS.forEach((name,i)=>{
+    const b=button('',()=>{$('level').value=$('level').value===String(i)?'':String(i);filters();});
+    b.append(node('span',undefined,'swatch key-'+i),node('span',name),node('strong'));
+    $('legend').append(b);
+  });
+  [...$('legend').children].forEach((b,i)=>{
+    b.setAttribute('aria-pressed',String($('level').value===String(i)));
+    b.lastChild.textContent=base.filter(c=>c.level===i).length;
+  });
+}
+$('reset-filters').addEventListener('click',()=>{
+  if(!data)return;
+  $('search').value='';$('level').value='';$('regional').checked=false;selected='';worldMap?.reset();filters();detail();
+});
 let data, selected = '', stops = [], savedCheck = '';
 for(const id of ['save','load','download-json','download-brief','import'])document.getElementById(id).disabled=true;
 function node(tag, value, cls) { const el=document.createElement(tag); if(value !== undefined)el.textContent=value; if(cls)el.className=cls; return el; }
@@ -27,26 +73,40 @@ $('back-explore').addEventListener('click',()=>tab('explore'));
 function country(code){return data?.countries.find(c=>c.code===code);}
 function filters() {
   const rows=visibleCountries(data.countries,{query:$('search').value,level:$('level').value,regional:$('regional').checked});
+  matches=rows;
+  if(selected&&!rows.some(c=>c.code===selected)){selected='';detail();}
+  legend();worldMap?.show(rows,selected);
+  if(rows.length===1)worldMap?.locate(rows[0].code);
   $('result-count').textContent=rows.length+' of '+data.countries.length+' destinations';
   const fragment=document.createDocumentFragment();
-  for(const c of rows){const b=button('',()=>{selected=c.code;filters();detail();},'country');b.setAttribute('aria-pressed',String(selected===c.code));const title=node('span');title.append(node('span',c.name,'country-name'),node('small',c.code+(c.regional?' · Regional advice':'')));b.append(title,badge(c));fragment.append(b);}
+  for(const c of rows){const b=button('',()=>selectDestination(c.code,true),'country');b.setAttribute('aria-pressed',String(selected===c.code));const title=node('span');title.append(node('span',c.name,'country-name'),node('small',c.code+(c.regional?' · Regional advice':'')));b.append(title,badge(c));fragment.append(b);}
   $('countries').replaceChildren(fragment);
   if(!rows.length)$('countries').append(node('p','No matching destinations. Try another name or clear the filters.','empty'));
 }
 function detail() {
-  const c=country(selected);if(!c)return;
+  const c=country(selected);
+  if(!c){
+    const root=$('detail');
+    root.replaceChildren(node('p','EXPLORE THE MAP','eyebrow'),node('h2','Where are you going?'),node('p','Choose a destination to see the latest change, read the official advice or add a stop to your trip. Select a coloured key to filter by level.'));
+    const picks=node('div',undefined,'actions');
+    const rows=['MX','JP','PT-20','IS'].map(code=>matches.find(c=>c.code===code)).filter(Boolean);
+    for(const row of (rows.length?rows:matches.slice(0,4)))picks.append(button(row.name,()=>selectDestination(row.code,true)));
+    root.append(picks);return;
+  }
   const root=$('detail');root.replaceChildren(badge(c),node('h2',c.name),node('p',c.advisory));
   if(c.regional)root.append(node('p','Regional advisories apply. Open the official page to see which areas are affected.','regional-note'));
   root.append(node('h3','Latest published change'),node('p',c.update),node('p',c.change_type+' · '+readable(c.updated_at),'subtle'),official(c),entryLinks(c));
   const actions=node('div',undefined,'actions');const exists=stops.some(s=>s.code===c.code);
-  const add=button(exists?'Already in your trip':'Add to my trip',()=>{if(stops.length>=60){status('A trip can contain up to 60 destinations.');tab('trip');return;}stops.push({code:c.code,start:'',end:'',notes:'',snapshot:{...c}});renderTrip();detail();status(c.name+' added. Choose dates or continue exploring.');},'primary');add.disabled=exists;actions.append(add,button('View my trip',()=>tab('trip')));root.append(actions);
+  const add=button(exists?'Already in your trip':'Add to my trip',()=>{if(stops.length>=60){status('A trip can contain up to 60 destinations.');tab('trip');return;}stops.push({code:c.code,start:'',end:'',notes:'',snapshot:{...c}});renderTrip();detail();status(c.name+' added. Choose dates or continue exploring.');},'primary');add.disabled=exists;actions.append(add,button('View my trip',()=>tab('trip')));root.insertBefore(actions,root.querySelector('h3'));
+  root.append(button('Back to map',()=>$('map').scrollIntoView({block:'start'})));
 }
 function renderTrip() {
-  $('trip-count').textContent=stops.length;
+  $('trip-count').textContent=stops.length;tripOverview();
   const fragment=document.createDocumentFragment();
   stops.forEach((s,index)=>{
     const current=country(s.code), c=current||s.snapshot;
     const article=node('article',undefined,'stop'), head=node('div',undefined,'stop-head'), heading=node('div');
+    article.id='stop-'+s.code;article.tabIndex=-1;
     heading.append(node('h3',(index+1)+'. '+c.name),badge(c));head.append(heading,button('Remove',()=>{stops.splice(index,1);renderTrip();detail();status('Destination removed from this tab. Save again to update your device copy.');}));
     article.append(head);
     const changed=changedFields(s.snapshot,current);
@@ -81,7 +141,7 @@ $('trip-title').addEventListener('input',()=>status('Unsaved changes stay in thi
 function history() {
   $('history-note').textContent='Observation began '+readable(data.baseline_at)+'. This records differences between captured advisory summaries, not every edit to the full official pages. Up to '+data.changes.length+' recent recorded changes are shown.';
   const fragment=document.createDocumentFragment();
-  for(const change of data.changes){const a=node('article',undefined,'change-card');a.append(node('h3',change.name),node('p',change.kind+' · detected '+readable(change.detected_at),'subtle'));if(change.after)a.append(node('p',change.after.advisory),node('p',change.after.update));if(country(change.code))a.append(button('View destination',()=>{selected=change.code;detail();filters();tab('explore');$('detail').scrollIntoView({behavior:'smooth',block:'nearest'});}));fragment.append(a);}
+  for(const change of data.changes){const a=node('article',undefined,'change-card');a.append(node('h3',change.name),node('p',change.kind+' · detected '+readable(change.detected_at),'subtle'));if(change.after)a.append(node('p',change.after.advisory),node('p',change.after.update));if(country(change.code))a.append(button('View destination',()=>{$('reset-filters').click();tab('explore');selectDestination(change.code,true);}));fragment.append(a);}
   $('change-list').replaceChildren(fragment);if(!data.changes.length)$('change-list').append(node('p','No changes have been observed since the first capture. Official update dates are still shown for every destination.','empty'));
 }
 async function init(){try{
@@ -91,10 +151,10 @@ async function init(){try{
   for(const id of ['save','load','download-json','download-brief','import'])$(id).disabled=false;
   $('source-status').textContent=data.countries.length+' official destinations · checked '+readable(data.checked_at)+' · source edition '+readable(data.source_generated_at);
   if(Date.now()-Date.parse(data.checked_at)>6*3600000){$('stale').hidden=false;$('stale').textContent='This capture is more than six hours old. Check the official destination pages for current advice.';}
-  for(const name of ['search','level','regional'])$(name).addEventListener('input',filters);
+  for(const name of ['search','level','regional'])$(name).addEventListener('input',()=>{filters();detail();});
   const target=new URLSearchParams(location.search).get("destination");
   if(country(target)){selected=target;$('search').value=country(target).name;detail();}
   fetch("./data/entry-requirements.json").then(r=>r.ok?r.json():null).then(entry=>{if(entry?.profiles){entryData=entry;detail();renderTrip();}}).catch(()=>{});
-  filters();renderTrip();history();status('Nothing has been saved on this device by this session.');
+  filters();detail();renderTrip();history();maps();status('Nothing has been saved on this device by this session.');
 }catch(error){$('source-status').textContent='The advisory capture could not be loaded. Open the official advice link above.';$('countries').replaceChildren(node('p','Please reload when the snapshot is available. No current advice can be shown.','empty'));for(const id of ['save','download-json','download-brief'])$(id).disabled=true;}}
 init();

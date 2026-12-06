@@ -1,7 +1,7 @@
 {
   "id": "tripbrief",
   "title": "Trip Brief",
-  "description": "Build a private itinerary with current Canadian travel advisories and export a dated travel brief.",
+  "description": "Explore Canadian travel advisories on a world map. Pin your destinations, check regional warnings and export a private itinerary.",
   "category": "places",
   "tags": [
     "travel",
@@ -9,7 +9,10 @@
     "advisories",
     "itinerary",
     "international",
-    "offline"
+    "offline",
+    "travel advisory map",
+    "world map",
+    "regional warnings"
   ],
   "icon": "map",
   "url": "/tripbrief/",
