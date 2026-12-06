@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-06T18:04:56Z",
-  "source_generated_at": "2026-12-06T16:40:17Z",
+  "checked_at": "2026-12-06T19:12:07Z",
+  "source_generated_at": "2026-12-06T18:40:18Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -2184,9 +2184,9 @@
       "level": 2,
       "regional": true,
       "advisory": "Avoid non-essential travel (with regional advisories)",
-      "updated_at": "2026-12-01T11:51:31Z",
+      "updated_at": "2026-12-06T18:26:43Z",
       "change_type": "Regular text update",
-      "update": "Risk level section – Avoid all travel to King Abdullah Financial District, in Riyadh",
+      "update": "Safety and security section – updated information on the security situation",
       "url": "https://travel.gc.ca/destinations/saudi-arabia"
     },
     {
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "SA",
+      "name": "Saudi Arabia",
+      "detected_at": "2026-12-06T19:12:07Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2026-12-01T11:51:31Z",
+        "update": "Risk level section – Avoid all travel to King Abdullah Financial District, in Riyadh",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2026-12-06T18:26:43Z",
+        "update": "Safety and security section – updated information on the security situation",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "LK",
       "name": "Sri Lanka",
@@ -4941,28 +4963,6 @@
         "regional": false,
         "advisory": "Exercise a high degree of caution",
         "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "ID",
-      "name": "Indonesia",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-11-04T21:24:03Z",
-        "update": "Entry and exit requirements section – updated information on visas",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:40:20Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
       }
