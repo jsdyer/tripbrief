@@ -36,3 +36,5 @@
 
 .oceans{font:italic 15px Georgia,serif;letter-spacing:3px;fill:#4f7180}
 .map-name{fill:#142f40;stroke:white;paint-order:stroke;stroke-linejoin:round;font-weight:700}
+.map-source,.map-key,.map-actions { color:var(--muted) }
+#legend [aria-pressed=true] { background:#e8f9f5; box-shadow:inset 0 0 0 2px var(--plum) }

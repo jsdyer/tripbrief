@@ -3,14 +3,20 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{{DESCRIPTION}}"><title>Canadian travel advisories for your itinerary · {{TITLE}}</title>
-<link rel="stylesheet" href="./style.css"><script type="module" src="./app.mjs?v=map1"></script>{{VISIT_COUNTER}}
-<link rel="stylesheet" href="./map.css">
+<meta name="theme-color" content="#3b2850"><link rel="icon" type="image/svg+xml" href="./trip.svg"><link rel="stylesheet" href="./style.css?v=2"><script type="module" src="./app.mjs?v=map1"></script>{{VISIT_COUNTER}}
+<link rel="stylesheet" href="./map.css?v=2">
 </head>
 <body data-tool-id="{{TOOL_ID}}">
 <a class="skip" href="#main">Skip to content</a>
-<header class="top"><a href="https://coolcode.ca/">← CoolCode</a><a href="{{SOURCE_URL}}">Source &amp; guide ↗</a></header>
+<header class="top"><a href="https://coolcode.ca/">← CoolCode</a><a href="./entry/">Passports &amp; entry rules</a><a href="{{SOURCE_URL}}">Source &amp; guide ↗</a></header>
 <main id="main">
-<section class="hero"><div><p class="eyebrow">PLAN WITH THE OFFICIAL PICTURE</p><h1>{{TITLE}}</h1><p class="intro">Explore Canadian travel advice on the world map. Choose destinations and take a dated brief with you.</p></div><div class="hero-note"><strong>Private by default</strong><span>Trip notes stay in this tab.<br>Save to this device only when you choose.</span></div></section>
+<section class="hero">
+  <div class="ticket"><img src="./trip.svg" alt="" width="88" height="88"><div>
+    <p class="eyebrow">Canadian travel advisories</p><h1>{{TITLE}}</h1>
+    <p class="intro">Pick a destination on the map or search by name. Add stops to build a dated travel brief.</p>
+  </div></div>
+  <div class="hero-note"><strong>Private by default</strong><span>Your notes stay in this tab unless you choose to save or export them.</span></div>
+</section>
 <div class="source-strip"><span id="source-status" role="status">Loading the official advisory capture…</span><a href="https://travel.gc.ca/travelling/advisories" target="_blank" rel="noopener">Read official advice ↗</a></div>
 <p id="stale" class="warning" hidden></p>
 <nav class="tabs" aria-label="Workspace"><button id="tab-explore" aria-selected="true" aria-controls="explore">Explore destinations</button><button id="tab-trip" aria-selected="false" aria-controls="trip">My trip <span id="trip-count">0</span></button><button id="tab-changes" aria-selected="false" aria-controls="changes">Recent changes</button></nav>

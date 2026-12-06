@@ -22,15 +22,25 @@ class BuildTests(unittest.TestCase):
         tool.update(changes)
         (self.root / "tool.json").write_text(json.dumps(tool))
 
+    def test_mark_on_every_page(self):
+        build(self.root)
+        dist = self.root / "dist"
+        self.assertTrue((dist / "trip.svg").is_file())
+        for path in dist.rglob("index.html"):
+            page = path.read_text()
+            prefix = "../" * len(path.parent.relative_to(dist).parts) or "./"
+            self.assertIn(f'rel="icon" type="image/svg+xml" href="{prefix}trip.svg"', page, path)
+            self.assertIn(f'<img src="{prefix}trip.svg" alt=""', page, path)
+
     def test_build_is_scoped_to_web_and_escapes_metadata(self):
         (self.root / "private.txt").write_text("must not publish")
         self.edit(title='<img src=x onerror="bad()">')
         build(self.root)
         page = (self.root / "dist/index.html").read_text()
         self.assertIn('&lt;img', page)
-        self.assertNotIn('<img', page)
+        self.assertNotIn('<img src=x', page)
         self.assertNotIn('{{', page)
-        self.assertIn('href="./style.css"', page)
+        self.assertIn('href="./style.css?v=2"', page)
         self.assertFalse((self.root / "dist/private.txt").exists())
         self.assertTrue((self.root / "dist/.nojekyll").exists())
 

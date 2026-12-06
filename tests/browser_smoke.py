@@ -70,7 +70,8 @@ def main():
                 page.locator('#load').click()
                 expect(page.locator('#stops .stop')).to_have_count(1)
                 expect(page.get_by_label('Arrival date for Azores',exact=True)).to_have_value('2027-06-03')
-                assert page.locator('img').count()==0
+                assert page.locator('img').count()==1
+                assert page.locator('.ticket img').get_attribute('src')=='./trip.svg'
                 with page.expect_download() as event: page.locator('#download-json').click()
                 exported=json.loads(Path(event.value.path()).read_text())
                 assert exported['stops'][0]['code']=='PT-20'

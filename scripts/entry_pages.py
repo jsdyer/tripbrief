@@ -22,7 +22,7 @@ def publish_entry_pages(stage,tool,capture):
         target=stage/route;target.mkdir(exist_ok=True)
         relative="../"*len(route.strip("/").split("/"))
         canonical=f'<link rel="canonical" href="{base+route}">' if hosted else ""
-        html=f'''<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · Trip Brief</title><meta name="description" content="{escape(description,quote=True)}">{canonical}<link rel="stylesheet" href="{relative}style.css"></head><body><main><a href="{relative}">← Trip Brief</a><h1>{escape(title)}</h1><p>{escape(description)}</p>{body}</main><footer><a href="https://coolcode.ca/">CoolCode.ca</a></footer></body></html>'''
+        html=f'''<!doctype html><html lang="en-CA"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{escape(title)} · Trip Brief</title><meta name="description" content="{escape(description,quote=True)}">{canonical}<meta name="theme-color" content="#3b2850"><link rel="icon" type="image/svg+xml" href="{relative}trip.svg"><link rel="stylesheet" href="{relative}style.css?v=2"></head><body class="entry"><header class="top"><a href="{relative}" class="brand"><img src="{relative}trip.svg" alt="" width="44" height="44">Trip Brief</a><a href="{relative}entry/">Entry guide</a></header><main><h1>{escape(title)}</h1><p>{escape(description)}</p>{body}</main><footer><a href="https://coolcode.ca/">CoolCode.ca</a></footer></body></html>'''
         (target/"index.html").write_text(html,encoding="utf8");routes.append(route)
     profile_links=[]
     for profile in info["profiles"]:
