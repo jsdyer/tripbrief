@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T14:00:23Z",
-  "source_generated_at": "2026-12-07T11:40:43Z",
+  "checked_at": "2026-12-07T15:14:33Z",
+  "source_generated_at": "2026-12-07T15:00:19Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -1092,7 +1092,7 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-12-04T15:06:12Z",
+      "updated_at": "2026-12-07T14:03:32Z",
       "change_type": "Regular text update",
       "update": "Natural disasters and climate section – added information on El Niño",
       "url": "https://travel.gc.ca/destinations/honduras"
@@ -1128,7 +1128,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-01T10:22:14Z",
+      "updated_at": "2026-12-07T14:24:45Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/iceland"
@@ -2400,7 +2400,7 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-10-14T19:26:52Z",
+      "updated_at": "2026-12-07T14:48:55Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/sweden"
@@ -2767,6 +2767,72 @@
     }
   ],
   "changes": [
+    {
+      "code": "HN",
+      "name": "Honduras",
+      "detected_at": "2026-12-07T15:14:33Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-04T15:06:12Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-07T14:03:32Z",
+        "update": "Natural disasters and climate section – added information on El Niño",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "IS",
+      "name": "Iceland",
+      "detected_at": "2026-12-07T15:14:33Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-01T10:22:14Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-07T14:24:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "SE",
+      "name": "Sweden",
+      "detected_at": "2026-12-07T15:14:33Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-10-14T19:26:52Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-07T14:48:55Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "AU",
       "name": "Australia",
@@ -4891,72 +4957,6 @@
         "updated_at": "2026-11-30T18:42:39Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "CM",
-      "name": "Cameroon",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-11-30T18:42:39Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:44:03Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "DE",
-      "name": "Germany",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T10:17:38Z",
-        "update": "Editorial change",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "DJ",
-      "name": "Djibouti",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-10-14T13:54:15Z",
-        "update": "Natural disasters and climate section – added information on El Niño",
-        "change_type": "Regular text update"
       },
       "after": {
         "level": 1,
