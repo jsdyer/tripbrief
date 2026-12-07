@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-07T16:09:18Z",
-  "source_generated_at": "2026-12-07T15:00:19Z",
+  "checked_at": "2026-12-07T17:17:54Z",
+  "source_generated_at": "2026-12-07T16:40:17Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -538,11 +538,11 @@
       "name": "China",
       "name_fr": "Chine",
       "level": 1,
-      "regional": true,
-      "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-24T12:20:33Z",
-      "change_type": "Regional advisory modified",
-      "update": "Risk level section – avoid non-essential travel to parts of Gyirong County; Natural disasters and climate section – updated information on severe flash flooding and mudslides in the China-Nepal border area",
+      "regional": false,
+      "advisory": "Exercise a high degree of caution",
+      "updated_at": "2026-12-07T16:27:00Z",
+      "change_type": "Regional advisory removed",
+      "update": "Risk level section – removal of regional advisory for parts of Gyirong County; Natural disasters and climate section – updated information on severe flash flooding and mudslides in August 2026",
       "url": "https://travel.gc.ca/destinations/china"
     },
     {
@@ -1726,11 +1726,11 @@
       "name": "Nepal",
       "name_fr": "Népal",
       "level": 1,
-      "regional": true,
-      "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-03T16:56:03Z",
-      "change_type": "Regional advisory modified",
-      "update": "Risk levels section – avoid non-essential travel to parts of the Trishuli River corridor; Natural disasters and climate section – updated information on severe flooding and mudslides in Rasuwa district",
+      "regional": false,
+      "advisory": "Exercise a high degree of caution",
+      "updated_at": "2026-12-07T16:12:50Z",
+      "change_type": "Regional advisory removed",
+      "update": "Risk level section – removal of regional advisory for Trishuli River corridor in Rasuwa and Nuwakot districts; Natural disasters and climate section – updated information on monsoons",
       "url": "https://travel.gc.ca/destinations/nepal"
     },
     {
@@ -2767,6 +2767,50 @@
     }
   ],
   "changes": [
+    {
+      "code": "CN",
+      "name": "China",
+      "detected_at": "2026-12-07T17:17:54Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-24T12:20:33Z",
+        "update": "Risk level section – avoid non-essential travel to parts of Gyirong County; Natural disasters and climate section – updated information on severe flash flooding and mudslides in the China-Nepal border area",
+        "change_type": "Regional advisory modified"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-07T16:27:00Z",
+        "update": "Risk level section – removal of regional advisory for parts of Gyirong County; Natural disasters and climate section – updated information on severe flash flooding and mudslides in August 2026",
+        "change_type": "Regional advisory removed"
+      }
+    },
+    {
+      "code": "NP",
+      "name": "Nepal",
+      "detected_at": "2026-12-07T17:17:54Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-03T16:56:03Z",
+        "update": "Risk levels section – avoid non-essential travel to parts of the Trishuli River corridor; Natural disasters and climate section – updated information on severe flooding and mudslides in Rasuwa district",
+        "change_type": "Regional advisory modified"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-07T16:12:50Z",
+        "update": "Risk level section – removal of regional advisory for Trishuli River corridor in Rasuwa and Nuwakot districts; Natural disasters and climate section – updated information on monsoons",
+        "change_type": "Regional advisory removed"
+      }
+    },
     {
       "code": "HN",
       "name": "Honduras",
@@ -4918,50 +4962,6 @@
         "level": 3,
         "regional": false,
         "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "CF",
-      "name": "Central African Republic",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-11-30T18:42:39Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "CI",
-      "name": "Côte d'Ivoire (Ivory Coast)",
-      "detected_at": "2026-12-01T17:04:32Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-11-30T18:42:39Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
         "updated_at": "2026-12-01T15:53:27Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
