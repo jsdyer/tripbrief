@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-09T07:48:53Z",
-  "source_generated_at": "2026-12-08T20:00:16Z",
+  "checked_at": "2026-12-09T23:37:25Z",
+  "source_generated_at": "2026-12-09T17:40:17Z",
   "source_url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -552,9 +552,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-02T15:32:45Z",
-      "change_type": "Regular text update",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "updated_at": "2026-12-09T13:37:16Z",
+      "change_type": "Regional advisory increased",
+      "update": "Risk level section – avoid non-essential travel to the city of Villavicencio; Natural disasters and climate section – removed information on the August earthquake",
       "url": "https://travel.gc.ca/destinations/colombia"
     },
     {
@@ -912,9 +912,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-11-25T18:47:09Z",
+      "updated_at": "2026-12-09T15:51:44Z",
       "change_type": "Regular text update",
-      "update": "Safety and security section – added information on general elections",
+      "update": "Safety and security section – removed information on general elections",
       "url": "https://travel.gc.ca/destinations/gambia-the"
     },
     {
@@ -1394,7 +1394,7 @@
       "advisory": "Avoid all travel",
       "updated_at": "2026-12-01T20:23:33Z",
       "change_type": "Regular text update",
-      "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+      "update": "Health - Travel health notice for polio added",
       "url": "https://travel.gc.ca/destinations/libya"
     },
     {
@@ -1488,9 +1488,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-10-09T10:58:59Z",
+      "updated_at": "2026-12-09T12:18:43Z",
       "change_type": "Regular text update",
-      "update": "Natural disasters and climate section – added information on El Niñoq",
+      "update": "Natural disasters and climate section – added information on monsoons and cyclones",
       "url": "https://travel.gc.ca/destinations/maldives"
     },
     {
@@ -1584,7 +1584,7 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-12-08T18:09:30Z",
+      "updated_at": "2026-12-09T16:06:09Z",
       "change_type": "Regional advisory modified",
       "update": "Risk level section – exclusion to the regional advisory for Nuevo León broadened to the whole Monterrey Metropolitan Area",
       "url": "https://travel.gc.ca/destinations/mexico"
@@ -2004,9 +2004,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-12-01T10:51:47Z",
-      "change_type": "Editorial change",
-      "update": "Editorial change",
+      "updated_at": "2026-12-09T17:23:37Z",
+      "change_type": "Regular text update",
+      "update": "Entry and exit requirements section – updated information on health insurance; Health section – updated information on medication",
       "url": "https://travel.gc.ca/destinations/qatar"
     },
     {
@@ -2544,7 +2544,7 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-11-24T20:52:29Z",
+      "updated_at": "2026-12-09T11:43:25Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/tunisia"
@@ -2767,6 +2767,160 @@
     }
   ],
   "changes": [
+    {
+      "code": "CO",
+      "name": "Colombia",
+      "detected_at": "2026-12-09T23:37:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-02T15:32:45Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-09T13:37:16Z",
+        "update": "Risk level section – avoid non-essential travel to the city of Villavicencio; Natural disasters and climate section – removed information on the August earthquake",
+        "change_type": "Regional advisory increased"
+      }
+    },
+    {
+      "code": "GM",
+      "name": "Gambia, The",
+      "detected_at": "2026-12-09T23:37:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-11-25T18:47:09Z",
+        "update": "Safety and security section – added information on general elections",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-09T15:51:44Z",
+        "update": "Safety and security section – removed information on general elections",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "LY",
+      "name": "Libya",
+      "detected_at": "2026-12-09T23:37:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T20:23:33Z",
+        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-01T20:23:33Z",
+        "update": "Health - Travel health notice for polio added",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "detected_at": "2026-12-09T23:37:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-10-09T10:58:59Z",
+        "update": "Natural disasters and climate section – added information on El Niñoq",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-09T12:18:43Z",
+        "update": "Natural disasters and climate section – added information on monsoons and cyclones",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "MX",
+      "name": "Mexico",
+      "detected_at": "2026-12-09T23:37:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-08T18:09:30Z",
+        "update": "Risk level section – exclusion to the regional advisory for Nuevo León broadened to the whole Monterrey Metropolitan Area",
+        "change_type": "Regional advisory modified"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-09T16:06:09Z",
+        "update": "Risk level section – exclusion to the regional advisory for Nuevo León broadened to the whole Monterrey Metropolitan Area",
+        "change_type": "Regional advisory modified"
+      }
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "detected_at": "2026-12-09T23:37:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-01T10:51:47Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-09T17:23:37Z",
+        "update": "Entry and exit requirements section – updated information on health insurance; Health section – updated information on medication",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "TN",
+      "name": "Tunisia",
+      "detected_at": "2026-12-09T23:37:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-11-24T20:52:29Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-09T11:43:25Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "AR",
       "name": "Argentina",
@@ -4811,160 +4965,6 @@
         "updated_at": "2026-12-01T20:06:44Z",
         "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
         "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "TZ",
-      "name": "Tanzania",
-      "detected_at": "2026-12-01T21:10:06Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T15:53:28Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": true,
-        "advisory": "Exercise a high degree of caution (with regional advisories)",
-        "updated_at": "2026-12-01T20:06:43Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "UG",
-      "name": "Uganda",
-      "detected_at": "2026-12-01T21:10:06Z",
-      "kind": "updated",
-      "before": {
-        "level": 2,
-        "regional": true,
-        "advisory": "Avoid non-essential travel (with regional advisories)",
-        "updated_at": "2026-12-01T19:56:30Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 2,
-        "regional": true,
-        "advisory": "Avoid non-essential travel (with regional advisories)",
-        "updated_at": "2026-12-01T20:17:49Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "YE",
-      "name": "Yemen",
-      "detected_at": "2026-12-01T21:10:06Z",
-      "kind": "updated",
-      "before": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T15:53:27Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 3,
-        "regional": false,
-        "advisory": "Avoid all travel",
-        "updated_at": "2026-12-01T20:06:43Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "ZM",
-      "name": "Zambia",
-      "detected_at": "2026-12-01T21:10:06Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": true,
-        "advisory": "Exercise normal security precautions (with regional advisories)",
-        "updated_at": "2026-12-01T15:53:28Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 0,
-        "regional": true,
-        "advisory": "Exercise normal security precautions (with regional advisories)",
-        "updated_at": "2026-12-01T20:06:44Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      }
-    },
-    {
-      "code": "ZW",
-      "name": "Zimbabwe",
-      "detected_at": "2026-12-01T21:10:06Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T19:57:22Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Regular text update"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T20:18:21Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "GF",
-      "name": "French Guiana",
-      "detected_at": "2026-12-01T20:13:26Z",
-      "kind": "updated",
-      "before": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-12-01T15:50:03Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 0,
-        "regional": false,
-        "advisory": "Exercise normal security precautions",
-        "updated_at": "2026-12-01T19:48:40Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Regular text update"
-      }
-    },
-    {
-      "code": "GH",
-      "name": "Ghana",
-      "detected_at": "2026-12-01T20:13:26Z",
-      "kind": "updated",
-      "before": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T15:40:56Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Editorial change"
-      },
-      "after": {
-        "level": 1,
-        "regional": false,
-        "advisory": "Exercise a high degree of caution",
-        "updated_at": "2026-12-01T19:49:43Z",
-        "update": "The Health section was updated - travel health information (Public Health Agency of Canada)",
-        "change_type": "Regular text update"
       }
     }
   ]
