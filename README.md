@@ -9,8 +9,10 @@ Add destinations to your trip, set arrival/departure dates and write notes. The 
 
 Advice is checked hourly and every destination links to its official page. The checked time, source edition and individual official update dates mean different things. The summary does not include all regional boundaries, entry rules or health advice. Dates organize your itinerary; they do not predict future conditions or determine visa eligibility. Review full official advice before departure and while travelling. Exported briefs can become outdated.
 All destination details and offline briefs link to the official entry and exit section and IRCC’s Canadian entry document route. France, Japan and Mexico also have independently dated short-stay summaries for regular Canadian passports.
-Open [Travel money](https://coolcode.ca/tripbrief/#money) to see the same budget in two currencies, compare it with earlier reference rates and split it into daily amounts. Opening it from a dated stop uses both travel dates, including arrival and departure. The amount stays in this tab.
+Open **Travel money** to see the same budget in two currencies, compare it with earlier reference rates and split it into daily amounts. Opening it from a dated stop uses both travel dates, including arrival and departure. The amount stays in this tab.
 <!-- /coolcode:guide -->
+
+[Open Travel money →](https://coolcode.ca/tripbrief/#money)
 
 ## Development
 
