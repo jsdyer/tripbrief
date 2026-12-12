@@ -32,6 +32,9 @@ jobs:
       - name: Refresh official travel advisory index
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: python3 scripts/refresh.py
+      - name: Update travel money when a new reference date is expected
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        run: python3 scripts/travel_money.py || echo "::warning::Keeping the last validated exchange rates."
       - name: Test the application
         run: node --test tests/*.test.mjs
       - name: Test the builder
@@ -63,7 +66,7 @@ jobs:
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add web/data/index.json web/data/status.json
+          git add web/data/index.json web/data/status.json web/data/money.json
           if ! git diff --cached --quiet; then
             git commit -m 'data: refresh official travel advisories'
             git push

@@ -9,6 +9,7 @@ Add destinations to your trip, set arrival/departure dates and write notes. The 
 
 Advice is checked hourly and every destination links to its official page. The checked time, source edition and individual official update dates mean different things. The summary does not include all regional boundaries, entry rules or health advice. Dates organize your itinerary; they do not predict future conditions or determine visa eligibility. Review full official advice before departure and while travelling. Exported briefs can become outdated.
 All destination details and offline briefs link to the official entry and exit section and IRCC’s Canadian entry document route. France, Japan and Mexico also have independently dated short-stay summaries for regular Canadian passports.
+Open [Travel money](https://coolcode.ca/tripbrief/#money) to see the same budget in two currencies, compare it with earlier reference rates and split it into daily amounts. Opening it from a dated stop uses both travel dates, including arrival and departure. The amount stays in this tab.
 <!-- /coolcode:guide -->
 
 ## Development
@@ -31,7 +32,16 @@ config/source.json declares the reviewed source, minimum record count and observ
 
 .github/workflows/pages.yml refreshes at minute 29 every hour, tests, builds, runs real browser interactions, commits validated source captures and deploys Pages. The separate weekly .github/workflows/schedule-guard.yml renews only explicitly allowlisted workflows. The independent CoolCode server scheduler should dispatch pages.yml hourly as a second scheduler; GitHub schedules can be delayed or disabled. A probe older than six hours is shown as stale in the app.
 
+## Travel money
+
+The [Frankfurter v2 API](https://frankfurter.dev/) supplies a single provider’s [ECB reference rates](https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html) via `https://api.frankfurter.dev/v2/rates?providers=ECB&base=EUR&from=YYYY-MM-DD`. The API is public and keyless. We preserve original EUR quotes and dates. The calculator multiplies the amount by the destination quote divided by the starting quote on the same date. It compares against the last date on or before the chosen lookback, or the first available date for a shorter series. It labels the exact dates. Charges and local price differences are outside this estimate.
+
+The existing hourly workflow checks for weekday updates at 16, 19 and 22 UTC until the reference date is current. It writes `web/data/money.json` only after validating the 90-day series, keeps the previous copy and warns on failures. The latest public reference date is visible separately from advisory checks. The browser reads only the saved series. Budget, choices, dates and trip notes never go to the rate provider. Calculator settings are excluded from saved and exported plans.
+
 ## Expand or customize
+
+Add verified currency shortcuts by editing the destination code lists in `web/money-model.mjs`. The selectors always include every currency in the latest saved release. To force a rate update outside the collection window, run `python3 scripts/travel_money.py --refresh`, run the test and build commands above and commit the reviewed changes to main.
+
 
 Edit config/source.json to change the checked record floor or retained-change limit, then run the refresh, test and build commands above and commit the validated changes to main. Ordinary users can add any available destination using search without editing a preset list.
 

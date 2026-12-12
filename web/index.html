@@ -3,8 +3,9 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{{DESCRIPTION}}"><title>Canadian travel advisories for your itinerary · {{TITLE}}</title>
-<meta name="theme-color" content="#3b2850"><link rel="icon" type="image/svg+xml" href="./trip.svg"><link rel="stylesheet" href="./style.css?v=2"><script type="module" src="./app.mjs?v=map1"></script>{{VISIT_COUNTER}}
+<meta name="theme-color" content="#3b2850"><link rel="icon" type="image/svg+xml" href="./trip.svg"><link rel="stylesheet" href="./style.css?v=2"><script type="module" src="./app.mjs?v=money1"></script>{{VISIT_COUNTER}}
 <link rel="stylesheet" href="./map.css?v=2">
+<link rel="stylesheet" href="./money.css">
 </head>
 <body data-tool-id="{{TOOL_ID}}">
 <a class="skip" href="#main">Skip to content</a>
@@ -19,7 +20,7 @@
 </section>
 <div class="source-strip"><span id="source-status" role="status">Loading the official advisory capture…</span><a href="https://travel.gc.ca/travelling/advisories" target="_blank" rel="noopener">Read official advice ↗</a></div>
 <p id="stale" class="warning" hidden></p>
-<nav class="tabs" aria-label="Workspace"><button id="tab-explore" aria-selected="true" aria-controls="explore">Explore destinations</button><button id="tab-trip" aria-selected="false" aria-controls="trip">My trip <span id="trip-count">0</span></button><button id="tab-changes" aria-selected="false" aria-controls="changes">Recent changes</button></nav>
+<nav class="tabs" aria-label="Workspace"><button id="tab-explore" aria-selected="true" aria-controls="explore">Explore destinations</button><button id="tab-trip" aria-selected="false" aria-controls="trip">My trip <span id="trip-count">0</span></button><button id="tab-money" aria-selected="false" aria-controls="money">Travel money</button><button id="tab-changes" aria-selected="false" aria-controls="changes">Recent changes</button></nav>
 <section id="explore" class="workspace">
 <div class="filters"><label>Destination<input id="search" type="search" placeholder="Search country, territory or code" maxlength="100"></label><label>Advisory level<select id="level"><option value="">All levels</option><option value="0">Normal precautions</option><option value="1">High degree of caution</option><option value="2">Avoid non-essential travel</option><option value="3">Avoid all travel</option></select></label><label class="check"><input id="regional" type="checkbox"> With regional advisories</label></div>
 <div class="map-layout" id="map">
@@ -35,6 +36,25 @@
 </div>
 <section id="list" tabindex="-1" aria-label="Destination list"><div class="map-heading"><h2 id="result-count"></h2><a href="#map">Back to map ↑</a></div><div id="countries" class="countries" aria-label="Destination results"></div></section>
 </section>
+<section id="money" class="workspace" hidden>
+<h2>Travel money</h2>
+<p>What would the same budget convert to in two currencies? See how the amount changed over time and split it across travel days. Prices and card fees vary.</p>
+<div id="money-shortcuts"></div>
+<p id="money-status" role="status">Loading the saved reference rates…</p>
+<div id="calculator" hidden>
+<div class="money-form">
+<label>Total budget<input type="number" min="0.01" step="any" id="budget" value="1000" inputmode="decimal"></label>
+<label>Starting currency<select id="base-currency"></select></label>
+<label>Travel days<input type="number" min="1" step="1" id="trip-days" value="7" inputmode="numeric"></label>
+<label>First currency<select id="first-currency"></select></label>
+<label>Second currency<select id="second-currency"></select></label>
+<label>Compare with<select id="lookback"><option value="7">1 week ago</option><option value="30" selected>1 month ago</option><option value="90">3 months ago</option></select></label>
+</div>
+<p id="money-summary" aria-live="polite"></p>
+<div id="money-result"></div>
+</div>
+<p class="subtle">Calculated from <a href="https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html">ECB euro reference rates</a> via <a href="https://frankfurter.dev/">Frankfurter</a>. Each chart uses its own scale and shows published dates only. These estimates exclude fees. Exchange rates alone cannot tell you which place costs less.</p>
+</section>
 <section id="trip" class="workspace" hidden>
 <div class="trip-heading"><div><h2>Your travel brief</h2><p>Choose dates and notes for each destination. Advice describes the current capture; it does not predict conditions on those dates.</p></div><button id="back-explore">Add destinations</button></div>
 <section class="map-panel" id="trip-overview" hidden><h2>Your destinations</h2><p>Numbers follow the order you added places. Pins mark approximate locations. Select a stop to jump to its dates and notes.</p><div id="trip-map"></div><p class="map-source">Outlines from <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a> · Generalized borders. Colours show the current headline level. Stripes flag regional advice.</p><div id="stop-links"></div></section>
@@ -45,7 +65,7 @@
 </section>
 <section id="changes" class="workspace" hidden><h2>Changes observed by Trip Brief</h2><p id="history-note"></p><div id="change-list"></div></section>
 <p><a href="./entry/">Destination entry requirements, returning to Canada and bringing goods</a></p>
-<aside class="privacy"><strong>Your itinerary stays with you.</strong> This page downloads a public advisory snapshot and a world outline from CoolCode. The map needs no location permission or external map service. Search terms, dates and notes are processed locally. Exported files contain your notes; share them deliberately. The standard CoolCode counter records aggregate visits, not your itinerary.</aside>
+<aside class="privacy"><strong>Your itinerary stays with you.</strong> This page downloads public advisory, map and exchange rate snapshots from CoolCode. The map needs no location permission or external map service. Search terms, dates and notes are processed locally. Exported files contain your notes; share them deliberately. The standard CoolCode counter records aggregate visits, not your itinerary.</aside>
 <noscript><p>JavaScript is needed for search and trip planning. Visit <a href="https://travel.gc.ca/travelling/advisories">Canada's official travel advisories</a>.</p></noscript>
 </main>
 <footer>Source: Global Affairs Canada • <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence–Canada</a> • {{ISSUE_LINK}}</footer>

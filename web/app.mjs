@@ -67,8 +67,17 @@ function entryLinks(c) {
   block.append(go("Current official entry rules for "+c.name,c.url+"#entryexit"),document.createTextNode(" · "),go("Check Canadian entry documents with IRCC","https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html"));
   return block;
 }
-function tab(name) { for(const value of ['explore','trip','changes']){$(value).hidden=value!==name;$('tab-'+value).setAttribute('aria-selected',String(value===name));} }
-for(const name of ['explore','trip','changes'])$('tab-'+name).addEventListener('click',()=>tab(name));
+function tab(name,destination) {
+  if(name==='money'||location.hash==='#money'){
+    const url=new URL(location.href);
+    url.hash=name==='money'?'money':'';
+    window.history.replaceState(null,'',url);
+  }
+  if(name==='money')import('./money.mjs').then(m=>m.openMoney(stops,destination)).catch(()=>{
+    $('money-status').textContent='Travel money could not load. Try reloading this page.';
+  });
+   for(const value of ['explore','trip','money','changes']){$(value).hidden=value!==name;$('tab-'+value).setAttribute('aria-selected',String(value===name));} }
+for(const name of ['explore','trip','money','changes'])$('tab-'+name).addEventListener('click',()=>tab(name));
 $('back-explore').addEventListener('click',()=>tab('explore'));
 function country(code){return data?.countries.find(c=>c.code===code);}
 function filters() {
@@ -97,7 +106,7 @@ function detail() {
   if(c.regional)root.append(node('p','Regional advisories apply. Open the official page to see which areas are affected.','regional-note'));
   root.append(node('h3','Latest published change'),node('p',c.update),node('p',c.change_type+' · '+readable(c.updated_at),'subtle'),official(c),entryLinks(c));
   const actions=node('div',undefined,'actions');const exists=stops.some(s=>s.code===c.code);
-  const add=button(exists?'Already in your trip':'Add to my trip',()=>{if(stops.length>=60){status('A trip can contain up to 60 destinations.');tab('trip');return;}stops.push({code:c.code,start:'',end:'',notes:'',snapshot:{...c}});renderTrip();detail();status(c.name+' added. Choose dates or continue exploring.');},'primary');add.disabled=exists;actions.append(add,button('View my trip',()=>tab('trip')));root.insertBefore(actions,root.querySelector('h3'));
+  const add=button(exists?'Already in your trip':'Add to my trip',()=>{if(stops.length>=60){status('A trip can contain up to 60 destinations.');tab('trip');return;}stops.push({code:c.code,start:'',end:'',notes:'',snapshot:{...c}});renderTrip();detail();status(c.name+' added. Choose dates or continue exploring.');},'primary');add.disabled=exists;actions.append(add,button('View my trip',()=>tab('trip')),button('Travel money',()=>{tab('money',c);$('tab-money').scrollIntoView({block:'start'});}));root.insertBefore(actions,root.querySelector('h3'));
   root.append(button('Back to map',()=>$('map').scrollIntoView({block:'start'})));
 }
 function renderTrip() {
@@ -117,7 +126,11 @@ function renderTrip() {
     const dates=node('div',undefined,'dates');
     for(const [key,label] of [['start','Arrival date'],['end','Departure date']]){const l=node('label',label),input=node('input');input.type='date';input.value=s[key];input.setAttribute('aria-label',label+' for '+c.name);input.addEventListener('input',()=>{s[key]=input.value;status('Unsaved changes stay in this tab.');});l.append(input);dates.append(l);}
     const notes=node('label','Your notes'), textarea=node('textarea');textarea.rows=3;textarea.maxLength=2000;textarea.value=s.notes;textarea.placeholder='Booking reminders, places to check, contact details…';textarea.setAttribute('aria-label','Notes for '+c.name);textarea.addEventListener('input',()=>{s.notes=textarea.value;status('Unsaved changes stay in this tab.');});notes.append(textarea);
-    article.append(dates,notes,official(c),entryLinks(c));fragment.append(article);
+    const money=button('Travel money for '+c.name,()=>{
+      tab('money',{code:c.code,name:c.name,start:s.start,end:s.end});
+      $('tab-money').scrollIntoView({block:'start'});
+    });
+    article.append(dates,money,notes,official(c),entryLinks(c));fragment.append(article);
   });
   $('stops').replaceChildren(fragment);
   if(!stops.length)$('stops').append(node('p','Your trip is empty. Explore destinations and add the places you plan to visit.','empty'));
@@ -157,4 +170,5 @@ async function init(){try{
   fetch("./data/entry-requirements.json").then(r=>r.ok?r.json():null).then(entry=>{if(entry?.profiles){entryData=entry;detail();renderTrip();}}).catch(()=>{});
   filters();detail();renderTrip();history();maps();status('Nothing has been saved on this device by this session.');
 }catch(error){$('source-status').textContent='The advisory capture could not be loaded. Open the official advice link above.';$('countries').replaceChildren(node('p','Please reload when the snapshot is available. No current advice can be shown.','empty'));for(const id of ['save','download-json','download-brief'])$(id).disabled=true;}}
+if(location.hash==='#money')tab('money');
 init();
