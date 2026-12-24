@@ -3,16 +3,18 @@
 [Open Trip Brief](https://coolcode.ca/tripbrief/) · A private itinerary beside the current Canadian travel advisory index.
 
 <!-- coolcode:guide -->
-Explore the world map or search the destination list. Pick a colour to filter by Canada’s headline advice level. Stripes flag separate regional advice, so follow the official link for affected areas. Choose Caribbean or Europe to see small destinations more clearly. Add stops to see a numbered map in **My trip**.
+Explore the world map or search the destination list. Pick a colour to filter by Canada’s headline advice level. Stripes flag separate regional advice, so follow the official link for affected areas. Choose Caribbean or Europe to see small destinations more clearly. Add stops to see a numbered map in My trip.
 
 Add destinations to your trip, set arrival/departure dates and write notes. The tab keeps these in memory until you explicitly save on this device or export a file. Loading a previously saved trip highlights changes from its saved advisory evidence. Export JSON for later editing, or a self-contained HTML brief to open offline and print to PDF. Delete the device copy separately from clearing the current tab.
 
 Advice is checked hourly and every destination links to its official page. The checked time, source edition and individual official update dates mean different things. The summary does not include all regional boundaries, entry rules or health advice. Dates organize your itinerary; they do not predict future conditions or determine visa eligibility. Review full official advice before departure and while travelling. Exported briefs can become outdated.
 All destination details and offline briefs link to the official entry and exit section and IRCC’s Canadian entry document route. France, Japan and Mexico also have independently dated short-stay summaries for regular Canadian passports.
-Open **Travel money** to see the same budget in two currencies, compare it with earlier reference rates and split it into daily amounts. Opening it from a dated stop uses both travel dates, including arrival and departure. The amount stays in this tab.
+Open Travel money to see the same budget in two currencies, compare it with earlier reference rates and split it into daily amounts. Opening it from a dated stop uses both travel dates, including arrival and departure. The amount stays in this tab.
 
-Planning a Canadian stop? [Compare federal hotel guides by city and date](https://coolcode.ca/expensereceipt/#hotels). The calendar opens separately and receives no itinerary details.
+Planning a Canadian stop? Compare federal hotel guides by city and date. The calendar opens separately and receives no itinerary details.
 <!-- /coolcode:guide -->
+
+[Compare federal hotel guides by city and date](https://coolcode.ca/expensereceipt/#hotels)
 
 [Open Travel money →](https://coolcode.ca/tripbrief/#money)
 
