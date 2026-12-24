@@ -1,0 +1,147 @@
+[
+  {
+    "year": "2025-2026",
+    "source": "https://international.canada.ca/en/global-affairs/corporate/reports/consular/data-2025-2026",
+    "anchor": "passports",
+    "measure": "Number of passports issued",
+    "length": 10,
+    "retrieved": "2026-12-24",
+    "sha256": "a7ffe585eab893f3632afedecd3a1a936873e74cf2ba4cb807bc46327396405c",
+    "capture": "data/passports/2025-2026-2026-12-24.html.gz",
+    "caption": "Destinations with the most replacements of lost or stolen passports in 2025 to 2026",
+    "rows": [
+      [
+        "United States",
+        1808
+      ],
+      [
+        "Italy",
+        958
+      ],
+      [
+        "Spain",
+        844
+      ],
+      [
+        "United Kingdom",
+        729
+      ],
+      [
+        "France",
+        717
+      ],
+      [
+        "Mexico",
+        503
+      ],
+      [
+        "Portugal",
+        379
+      ],
+      [
+        "Germany",
+        275
+      ],
+      [
+        "Japan",
+        252
+      ],
+      [
+        "Greece",
+        244
+      ]
+    ],
+    "lost": 7106,
+    "stolen": 4193
+  },
+  {
+    "year": "2024-2025",
+    "source": "https://international.canada.ca/en/global-affairs/corporate/reports/consular/data-2024-2025",
+    "anchor": "4_1",
+    "measure": "Number of passports issued",
+    "length": 10,
+    "retrieved": "2026-12-24",
+    "sha256": "cdfa66b566fa2f94a7a4ded03c378a33f84eba641c82cd2f24736246f86a4ece",
+    "capture": "data/passports/2024-2025-2026-12-24.html.gz",
+    "caption": "Top 10 destinations for lost/stolen passports (2024-2025)",
+    "rows": [
+      [
+        "United States",
+        2268
+      ],
+      [
+        "Italy",
+        1322
+      ],
+      [
+        "Spain",
+        992
+      ],
+      [
+        "United Kingdom",
+        867
+      ],
+      [
+        "France",
+        765
+      ],
+      [
+        "Mexico",
+        479
+      ],
+      [
+        "Portugal",
+        429
+      ],
+      [
+        "Greece",
+        384
+      ],
+      [
+        "Germany",
+        287
+      ],
+      [
+        "Netherlands",
+        228
+      ]
+    ],
+    "lost": 6989,
+    "stolen": 5085
+  },
+  {
+    "year": "2023-2024",
+    "source": "https://international.canada.ca/en/global-affairs/corporate/reports/consular/data-2023-2024",
+    "anchor": "passports",
+    "measure": "Passport services",
+    "length": 5,
+    "retrieved": "2026-12-24",
+    "sha256": "69089bec6d4de236d9d2813ed2c25a5a2bfb186847dcc8aec5a1b13d63e54d1e",
+    "capture": "data/passports/2023-2024-2026-12-24.html.gz",
+    "caption": "Top destinations for lost/stolen passports 2023-2024",
+    "rows": [
+      [
+        "United States",
+        2124
+      ],
+      [
+        "Italy",
+        963
+      ],
+      [
+        "Spain",
+        941
+      ],
+      [
+        "France",
+        824
+      ],
+      [
+        "United Kingdom",
+        773
+      ]
+    ],
+    "lost": 4937,
+    "stolen": 6496
+  }
+]

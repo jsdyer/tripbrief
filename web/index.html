@@ -3,9 +3,10 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="{{DESCRIPTION}}"><title>Canadian travel advisories for your itinerary · {{TITLE}}</title>
-<meta name="theme-color" content="#3b2850"><link rel="icon" type="image/svg+xml" href="./trip.svg"><link rel="stylesheet" href="./style.css?v=2"><script type="module" src="./app.mjs?v=money1"></script>{{VISIT_COUNTER}}
+<meta name="theme-color" content="#3b2850"><link rel="icon" type="image/svg+xml" href="./trip.svg"><link rel="stylesheet" href="./style.css?v=2"><script type="module" src="./app.mjs?v=passports1"></script>{{VISIT_COUNTER}}
 <link rel="stylesheet" href="./map.css?v=2">
 <link rel="stylesheet" href="./money.css">
+<link rel="stylesheet" href="./passports.css">
 </head>
 <body data-tool-id="{{TOOL_ID}}">
 <a class="skip" href="#main">Skip to content</a>
@@ -20,7 +21,7 @@
 </section>
 <div class="source-strip"><span id="source-status" role="status">Loading the official advisory capture…</span><a href="https://travel.gc.ca/travelling/advisories" target="_blank" rel="noopener">Read official advice ↗</a></div>
 <p id="stale" class="warning" hidden></p>
-<nav class="tabs" aria-label="Workspace"><button id="tab-explore" aria-selected="true" aria-controls="explore">Explore destinations</button><button id="tab-trip" aria-selected="false" aria-controls="trip">My trip <span id="trip-count">0</span></button><button id="tab-money" aria-selected="false" aria-controls="money">Travel money</button><button id="tab-changes" aria-selected="false" aria-controls="changes">Recent changes</button></nav>
+<nav class="tabs" aria-label="Workspace"><button id="tab-explore" aria-selected="true" aria-controls="explore">Explore destinations</button><button id="tab-trip" aria-selected="false" aria-controls="trip">My trip <span id="trip-count">0</span></button><button id="tab-money" aria-selected="false" aria-controls="money">Travel money</button><button id="tab-changes" aria-selected="false" aria-controls="changes">Recent changes</button><button id="tab-passports" aria-selected="false" aria-controls="passports">Passports abroad</button></nav>
 <section id="explore" class="workspace">
 <div class="filters"><label>Destination<input id="search" type="search" placeholder="Search country, territory or code" maxlength="100"></label><label>Advisory level<select id="level"><option value="">All levels</option><option value="0">Normal precautions</option><option value="1">High degree of caution</option><option value="2">Avoid non-essential travel</option><option value="3">Avoid all travel</option></select></label><label class="check"><input id="regional" type="checkbox"> With regional advisories</label></div>
 <div class="map-layout" id="map">
@@ -64,10 +65,39 @@
 <p id="trip-status" class="subtle" role="status"></p><div id="stops"></div>
 <aside class="explain"><strong>Read beyond the headline.</strong> Regional warnings can apply to only part of a country. This summary does not contain full health, entry, safety or local-law guidance. Check each official destination page before booking and departure.</aside>
 </section>
+<section id="passports" class="workspace" hidden aria-labelledby="passport-caption">
+  <p class="eyebrow">Historical quiz · Global Affairs Canada · Separate from current travel advice</p>
+  <h2 id="passport-caption">Where did missions replace the most lost or stolen passports?</h2>
+  <p id="passport-loading" role="status">Loading consular reports…</p>
+  <div id="passport-game" hidden>
+    <p id="passport-metric"></p>
+    <div class="passport-controls">
+      <label>Fiscal year<select id="passport-year"></select></label>
+      <label>Guess rank<select id="passport-rank"></select></label>
+      <button id="passport-shuffle">Shuffle rank</button>
+      <button class="primary" id="passport-reveal">Reveal the list</button>
+    </div>
+    <p id="passport-score" role="status"></p>
+    <div id="passport-deck" role="group" aria-label="Destination stamps"></div>
+    <div id="passport-results" hidden>
+      <div id="passport-compare" aria-live="polite"></div>
+      <details><summary>Read the published table</summary>
+        <table><thead><tr><th>Rank</th><th>Destination</th><th id="passport-measure"></th></tr></thead><tbody id="passport-rows"></tbody></table>
+      </details>
+    </div>
+    <p id="passport-limits"></p>
+    <p><span id="passport-source"></span> · Open the text version of the passport graphic.</p>
+    <aside class="passport-context"><h3>Reports from all destinations</h3>
+      <div class="passport-counts"><span><strong id="passport-lost"></strong> reported lost</span><span><strong id="passport-stolen"></strong> reported stolen</span></div>
+      <p>These are reports of loss or theft. A replacement can be issued at another time or place. Residents abroad also use these services. The figures have no traveller denominator and cannot tell you how risky a destination is.</p>
+    </aside>
+  </div>
+  <p><a href="https://international.canada.ca/en/global-affairs/corporate/reports/consular">Canada’s annual consular reports</a> · <a href="./entry/">Current entry guides</a></p>
+</section>
 <section id="changes" class="workspace" hidden><h2>Changes observed by Trip Brief</h2><p id="history-note"></p><div id="change-list"></div></section>
 <p><a href="./entry/">Destination entry requirements, returning to Canada and bringing goods</a></p>
-<aside class="privacy"><strong>Your itinerary stays with you.</strong> This page downloads public advisory, map and exchange rate snapshots from CoolCode. The map needs no location permission or external map service. Search terms, dates and notes are processed locally. Exported files contain your notes; share them deliberately. The standard CoolCode counter records aggregate visits, not your itinerary.</aside>
-<noscript><p>JavaScript is needed for search and trip planning. Visit <a href="https://travel.gc.ca/travelling/advisories">Canada's official travel advisories</a>.</p></noscript>
+<aside class="privacy"><strong>Your itinerary stays with you.</strong> This page downloads public advisory, map, consular and exchange rate snapshots from CoolCode. The map needs no location permission or external map service. Search terms, dates and notes are processed locally. Exported files contain your notes; share them deliberately. The standard CoolCode counter records aggregate visits, not your itinerary.</aside>
+<noscript><p>JavaScript is needed for search and trip planning. <a href="https://international.canada.ca/en/global-affairs/corporate/reports/consular">Read the annual consular reports</a>. Visit <a href="https://travel.gc.ca/travelling/advisories">Canada's official travel advisories</a>.</p></noscript>
 </main>
 <footer>Source: Global Affairs Canada • <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence–Canada</a> • {{ISSUE_LINK}}</footer>
 </body></html>

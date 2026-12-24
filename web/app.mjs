@@ -68,16 +68,21 @@ function entryLinks(c) {
   return block;
 }
 function tab(name,destination) {
-  if(name==='money'||location.hash==='#money'){
+  if(['money','passports'].includes(name)||['#money','#passports'].includes(location.hash)){
     const url=new URL(location.href);
-    url.hash=name==='money'?'money':'';
+    url.hash=['money','passports'].includes(name)?name:'';
+    if(name!=='passports')url.searchParams.delete('report');
+    else if($('passport-year').value)url.searchParams.set('report',$('passport-year').value);
     window.history.replaceState(null,'',url);
   }
+  if(name==='passports')import('./passports.mjs').then(m=>m.openPassports()).catch(()=>{
+    $('passport-loading').textContent='The historical list could not open. Use the source below.';
+  });
   if(name==='money')import('./money.mjs').then(m=>m.openMoney(stops,destination)).catch(()=>{
     $('money-status').textContent='Travel money could not load. Try reloading this page.';
   });
-   for(const value of ['explore','trip','money','changes']){$(value).hidden=value!==name;$('tab-'+value).setAttribute('aria-selected',String(value===name));} }
-for(const name of ['explore','trip','money','changes'])$('tab-'+name).addEventListener('click',()=>tab(name));
+   for(const value of ['explore','trip','money','changes','passports']){$(value).hidden=value!==name;$('tab-'+value).setAttribute('aria-selected',String(value===name));} }
+for(const name of ['explore','trip','money','changes','passports'])$('tab-'+name).addEventListener('click',()=>tab(name));
 $('back-explore').addEventListener('click',()=>tab('explore'));
 function country(code){return data?.countries.find(c=>c.code===code);}
 function filters() {
@@ -171,4 +176,5 @@ async function init(){try{
   filters();detail();renderTrip();history();maps();status('Nothing has been saved on this device by this session.');
 }catch(error){$('source-status').textContent='The advisory capture could not be loaded. Open the official advice link above.';$('countries').replaceChildren(node('p','Please reload when the snapshot is available. No current advice can be shown.','empty'));for(const id of ['save','download-json','download-brief'])$(id).disabled=true;}}
 if(location.hash==='#money')tab('money');
+if(location.hash==='#passports')tab('passports');
 init();

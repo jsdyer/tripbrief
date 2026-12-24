@@ -1,7 +1,7 @@
 {
   "id": "tripbrief",
   "title": "Trip Brief",
-  "description": "Explore Canadian travel advisories on a world map. Pin your destinations, check regional warnings and export a private itinerary.",
+  "description": "Explore Canadian travel advisories, plan an itinerary or play a passport quiz using consular reports.",
   "category": "places",
   "tags": [
     "travel",
@@ -12,7 +12,10 @@
     "offline",
     "travel advisory map",
     "world map",
-    "regional warnings"
+    "regional warnings",
+    "passport replacements",
+    "lost passports",
+    "consular services"
   ],
   "icon": "map",
   "url": "/tripbrief/",
@@ -21,7 +24,7 @@
   "access": "browser",
   "data_info": {
     "mode": "mixed",
-    "detail": "Global Affairs Canada advisory summaries are checked hourly. Your itinerary, notes and saved comparison stay on your device. Three reviewed tourist-entry summaries have a separate weekly section check.",
+    "detail": "Global Affairs Canada advisories are checked hourly and selected entry sections weekly. The passport quiz uses three reviewed annual reports from 2023–24 through 2025–26.",
     "cadence": "Hourly",
     "probes": [
       {

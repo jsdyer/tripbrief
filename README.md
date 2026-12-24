@@ -12,6 +12,7 @@ All destination details and offline briefs link to the official entry and exit s
 Open Travel money to see the same budget in two currencies, compare it with earlier reference rates and split it into daily amounts. Opening it from a dated stop uses both travel dates, including arrival and departure. The amount stays in this tab.
 
 Planning a Canadian stop? Compare federal hotel guides by city and date. The calendar opens separately and receives no itinerary details.
+In Passports abroad, choose rank 2 for 2025–26 and try Italy. Its table lists 958 passports issued, down from 1,322 the previous year. The 2023–24 edition uses a different measure.
 <!-- /coolcode:guide -->
 
 [Compare federal hotel guides by city and date](https://coolcode.ca/expensereceipt/#hotels)
@@ -76,3 +77,9 @@ tool.json declares the homepage card, guide, source and freshness probe. The hub
 [Entry directory](https://coolcode.ca/tripbrief/entry/) links every current destination to its Global Affairs Canada entry section. The France, Japan and Mexico pages cover regular Canadian passports and tourism. The official page’s update and the successful entry-section check are separate dates. The directory links to IRCC for Canadian entry documents, CFIA for personal food and AIRS, and Transport Canada for vehicle admissibility.
 
 The separate weekly entry collector verifies the entire normalized text of each reviewed destination section against its SHA-256 before advancing the date. A changed section needs editorial review against the current official page. Check the source text, update the summary and hash in `web/data/entry-requirements.json`, run `python scripts/entry_checks.py` and repeat the build and browser tests. The main advisory index retains its independent hourly cadence.
+
+## Passports abroad
+
+[Play the passport quiz](https://coolcode.ca/tripbrief/#passports). This historical game uses the passport graphics’ accessible text tables in [Global Affairs Canada’s annual consular reports](https://international.canada.ca/en/global-affairs/corporate/reports/consular). It does not use itinerary details or current risk levels. The two top-ten lists count passports issued. The 2023–24 top five lists services. Reports of loss and theft are separate and include residents abroad. An unlisted place has no displayed count. The selected edition can appear in the URL. A guess stays in the tab.
+
+Review new editions annually, independently of the travel-advice checks. Download the official HTML and preserve it as `gzip -n -c report.html > data/passports/YYYY-YYYY-YYYY-MM-DD.html.gz`. Append its year, URL, section anchor, exact English measure, row count, retrieval date, uncompressed SHA-256 and archive path to `config/passports.json`. Run `python3 scripts/passports.py > /tmp/passports.json`, check the text caption, limits, totals and scope, and copy to `web/data/passports.json` only after comparison. Keep earlier captures. Run the regular tests, build and Pages publication steps. The year, destination and rank controls derive from the reviewed lists.
