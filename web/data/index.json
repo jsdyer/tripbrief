@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T21:08:56Z",
-  "source_generated_at": "2026-12-29T21:08:54Z",
+  "checked_at": "2026-12-29T21:26:14Z",
+  "source_generated_at": "2026-12-29T21:26:12Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -612,9 +612,9 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-12-28T20:07:20Z",
-      "change_type": "National advisory increased",
-      "update": "Risk level section – avoid all travel to Cuba",
+      "updated_at": "2026-12-29T21:22:10Z",
+      "change_type": "Regular text update",
+      "update": "Risk level section – updated information on commercial flights; Safety and security section – updated information on a military strike in Havana",
       "url": "https://travel.gc.ca/destinations/cuba"
     },
     {
@@ -1992,7 +1992,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T21:15:18Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/puerto-rico"
@@ -2256,7 +2256,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T21:23:30Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/sint-maarten"
@@ -2767,6 +2767,72 @@
     }
   ],
   "changes": [
+    {
+      "code": "CU",
+      "name": "Cuba",
+      "detected_at": "2026-12-29T21:26:14Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-28T20:07:20Z",
+        "update": "Risk level section – avoid all travel to Cuba",
+        "change_type": "National advisory increased"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-29T21:22:10Z",
+        "update": "Risk level section – updated information on commercial flights; Safety and security section – updated information on a military strike in Havana",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "PR",
+      "name": "Puerto Rico",
+      "detected_at": "2026-12-29T21:26:14Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T21:15:18Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "SX",
+      "name": "Sint Maarten",
+      "detected_at": "2026-12-29T21:26:14Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T21:23:30Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "KY",
       "name": "Cayman Islands",
