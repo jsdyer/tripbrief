@@ -1,5 +1,5 @@
 {
-  "url": "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json",
+  "url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "minimum_records": 200,
-  "history_limit": 100
+  "history_limit": 500
 }

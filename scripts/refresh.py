@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Validate the full official advisory index before replacing a public capture."""
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 import hashlib
 import json
 from pathlib import Path
@@ -12,7 +12,9 @@ from urllib.error import HTTPError, URLError
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
-SOURCE = "https://data.international.gc.ca/travel-voyage/index-alpha-eng.json"
+SOURCE = "https://www.international.gc.ca/opendata/data/v2/countries"
+LEVELS = ("Exercise normal security precautions", "Exercise a high degree of caution",
+          "Avoid non-essential travel", "Avoid all travel")
 CODE = re.compile(r"[A-Z]{2}(?:-[A-Z0-9]{1,4})?")
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 
@@ -36,10 +38,11 @@ def normalize(document, minimum=1):
     rows = document.get("data")
     if not isinstance(rows, dict) or len(rows) < minimum:
         raise ValueError("Incomplete advisory index")
-    generated = document["metadata"]["generated"]["timestamp"]
-    if not isinstance(generated, int):
-        raise ValueError("Invalid source generation time")
-    source_generated = datetime.fromtimestamp(generated, timezone.utc).isoformat(timespec="seconds").replace("+00:00", "Z")
+    meta = document.get("metadata")
+    if (not isinstance(meta, dict) or meta.get("api-version") != "2" or
+            meta.get("http-status-code") != "200" or meta.get("error-message") is not None):
+        raise ValueError("Expected a successful version 2 advisory response")
+    source_generated = stamp(meta.get("date-created"))
     countries = []
     for code, row in rows.items():
         if not CODE.fullmatch(code) or row.get("country-iso") != code:
@@ -50,16 +53,25 @@ def normalize(document, minimum=1):
         if type(level) is not int or level not in range(4):
             raise ValueError("Unknown advisory level")
         regional = row.get("has-regional-advisory")
-        if regional not in (0, 1):
+        if type(regional) is not int or regional not in (0, 1):
             raise ValueError("Invalid regional advisory flag")
         en, fr = row["eng"], row["fra"]
+        expected = LEVELS[level] + (" (with regional advisories)" if regional else "")
+        if en["advisory-text"] != expected:
+            raise ValueError("Review the advisory wording, level and regional flag")
+        published = row["date-published"]
+        updated = stamp(published["asp"])
+        if (type(published.get("timestamp")) is not int or
+                int(datetime.fromisoformat(updated).timestamp()) != published["timestamp"]
+                or updated > source_generated):
+            raise ValueError("Advisory publication times disagree with the index")
         slug = en["url-slug"]
         if not SLUG.fullmatch(slug):
             raise ValueError("Unexpected official URL slug")
         countries.append({
             "code": code, "name": text(en["name"], 150), "name_fr": text(fr["name"], 150),
             "level": level, "regional": bool(regional), "advisory": text(en["advisory-text"], 300),
-            "updated_at": stamp(row["date-published"]["asp"]),
+            "updated_at": updated,
             "change_type": text(row["recent-updates-type"], 150),
             "update": text(en["recent-updates"] or "No change summary provided in the official index."),
             "url": "https://travel.gc.ca/destinations/" + slug,
@@ -113,13 +125,15 @@ def download():
                 raise ValueError("Advisory index exceeds 2 MB")
             return json.loads(raw)
         except HTTPError as error:
-            if attempt == 2 or error.code not in (408, 500, 502, 503, 504) or error.headers.get("Retry-After"):
+            if (attempt == 2 or error.code not in (408, 500, 502, 503, 504)
+                    or any(key.lower() == "retry-after" for key in (error.headers or {}))):
                 raise
             reason = f"HTTP {error.code}"
         except (TimeoutError, ConnectionError, IncompleteRead, RemoteDisconnected, URLError) as error:
-            if attempt == 2:
+            cause = error.reason if isinstance(error, URLError) else error
+            if attempt == 2 or not isinstance(cause, (TimeoutError, ConnectionError, IncompleteRead)):
                 raise
-            reason = type(error).__name__
+            reason = type(cause).__name__
         delay = (5, 15)[attempt]
         print(f"Advisory download failed ({reason}). Retrying in {delay}s.", flush=True)
         sleep(delay)
@@ -132,15 +146,26 @@ def refresh(root=ROOT, fetch=None, now=None):
     document = download() if fetch is None else fetch(SOURCE)
     now = stamp(now or datetime.now(timezone.utc).isoformat())
     generated, countries = normalize(document, config["minimum_records"])
-    if generated > now or any(c["updated_at"] > now for c in countries):
-        raise ValueError("Source reports a future timestamp")
+    # The API generates each response. Individual advisories can legitimately be much older.
+    age = datetime.fromisoformat(now) - datetime.fromisoformat(generated)
+    if not timedelta() <= age <= timedelta(hours=6):
+        raise ValueError("Advisory response is in the future or more than six hours old")
     path = root / "web/data/index.json"
     previous = json.loads(path.read_text()) if path.exists() else None
     if previous and len(countries) < len(previous["countries"]) * .95:
         raise ValueError("Unexpected destination loss; retain prior capture and review")
     recent = previous.get("changes", []) if previous else []
     if previous:
-        recent = changes_between(previous["countries"], countries, now) + recent
+        old = {c["code"]: c for c in validate_public(previous)["countries"]}
+        if (now < previous["checked_at"] or generated < previous["source_generated_at"]
+                or any(c["code"] in old and c["updated_at"] < old[c["code"]]["updated_at"] for c in countries)):
+            raise ValueError("Advisory dates went backwards. Retain the last complete capture for review.")
+        changes = changes_between(previous["countries"], countries, now)
+        # Keep changed risk levels visible even in a large batch of editorial changes.
+        changes.sort(key=lambda c: bool(c["before"] and c["after"] and
+                     c["before"]["level"] == c["after"]["level"] and
+                     c["before"]["regional"] == c["after"]["regional"]))
+        recent = changes + recent
     capture = {"schema": 1, "checked_at": now, "source_generated_at": generated,
                "source_url": SOURCE, "baseline_at": previous["baseline_at"] if previous else now,
                "countries": countries, "changes": recent[:config["history_limit"]]}
