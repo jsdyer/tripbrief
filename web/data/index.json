@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T19:09:18Z",
-  "source_generated_at": "2026-12-29T19:09:16Z",
+  "checked_at": "2026-12-29T20:09:22Z",
+  "source_generated_at": "2026-12-29T20:09:20Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -84,7 +84,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T19:30:52Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/anguilla"
@@ -300,7 +300,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T19:40:31Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/bermuda"
@@ -1956,9 +1956,9 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-12-22T13:32:49Z",
-      "change_type": "Editorial change",
-      "update": "Health – Travel health notice for Lunar New Year added",
+      "updated_at": "2026-12-29T19:15:30Z",
+      "change_type": "Regular text update",
+      "update": "Natural disasters and climate section – updated information on Kanlaon volcano",
       "url": "https://travel.gc.ca/destinations/philippines"
     },
     {
@@ -2532,7 +2532,7 @@
       "level": 1,
       "regional": true,
       "advisory": "Exercise a high degree of caution (with regional advisories)",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T19:20:56Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/trinidad-and-tobago"
@@ -2652,9 +2652,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-21T19:13:13Z",
+      "updated_at": "2026-12-29T19:25:12Z",
       "change_type": "Editorial change",
-      "update": "Health – editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/united-states"
     },
     {
@@ -2767,6 +2767,116 @@
     }
   ],
   "changes": [
+    {
+      "code": "AI",
+      "name": "Anguilla",
+      "detected_at": "2026-12-29T20:09:22Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T19:30:52Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "BM",
+      "name": "Bermuda",
+      "detected_at": "2026-12-29T20:09:22Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T19:40:31Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "PH",
+      "name": "Philippines",
+      "detected_at": "2026-12-29T20:09:22Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-22T13:32:49Z",
+        "update": "Health – Travel health notice for Lunar New Year added",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-29T19:15:30Z",
+        "update": "Natural disasters and climate section – updated information on Kanlaon volcano",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "TT",
+      "name": "Trinidad and Tobago",
+      "detected_at": "2026-12-29T20:09:22Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 1,
+        "regional": true,
+        "advisory": "Exercise a high degree of caution (with regional advisories)",
+        "updated_at": "2026-12-29T19:20:56Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "detected_at": "2026-12-29T20:09:22Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-21T19:13:13Z",
+        "update": "Health – editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T19:25:12Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "SR",
       "name": "Suriname",
