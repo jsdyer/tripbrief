@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T15:04:45Z",
-  "source_generated_at": "2026-12-29T15:04:43Z",
+  "checked_at": "2026-12-29T16:07:11Z",
+  "source_generated_at": "2026-12-29T16:07:08Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -1488,9 +1488,9 @@
       "level": 1,
       "regional": false,
       "advisory": "Exercise a high degree of caution",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T15:50:50Z",
       "change_type": "Regular text update",
-      "update": "Editorial change",
+      "update": "Laws and culture section – updated information on drugs",
       "url": "https://travel.gc.ca/destinations/maldives"
     },
     {
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "MV",
+      "name": "Maldives",
+      "detected_at": "2026-12-29T16:07:11Z",
+      "kind": "updated",
+      "before": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 1,
+        "regional": false,
+        "advisory": "Exercise a high degree of caution",
+        "updated_at": "2026-12-29T15:50:50Z",
+        "update": "Laws and culture section – updated information on drugs",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "CU",
       "name": "Cuba",
