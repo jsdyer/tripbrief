@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T18:09:07Z",
-  "source_generated_at": "2026-12-29T18:09:05Z",
+  "checked_at": "2026-12-29T19:09:18Z",
+  "source_generated_at": "2026-12-29T19:09:16Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -2112,7 +2112,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T18:10:05Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/saint-vincent-the-grenadines"
@@ -2388,9 +2388,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-21T18:46:35Z",
-      "change_type": "Regular text update",
-      "update": "Health – Travel health notice for chikungunya was removed",
+      "updated_at": "2026-12-29T18:20:44Z",
+      "change_type": "Editorial change",
+      "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/suriname"
     },
     {
@@ -2700,9 +2700,9 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T18:28:09Z",
       "change_type": "Regular text update",
-      "update": "Editorial change",
+      "update": "Health – Outbreak monitoring alert for yellow fever was added",
       "url": "https://travel.gc.ca/destinations/venezuela"
     },
     {
@@ -2767,6 +2767,72 @@
     }
   ],
   "changes": [
+    {
+      "code": "SR",
+      "name": "Suriname",
+      "detected_at": "2026-12-29T19:09:18Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-21T18:46:35Z",
+        "update": "Health – Travel health notice for chikungunya was removed",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T18:20:44Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "VC",
+      "name": "Saint Vincent & the Grenadines",
+      "detected_at": "2026-12-29T19:09:18Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T18:10:05Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "VE",
+      "name": "Venezuela",
+      "detected_at": "2026-12-29T19:09:18Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-29T18:28:09Z",
+        "update": "Health – Outbreak monitoring alert for yellow fever was added",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "KN",
       "name": "Saint Kitts and Nevis",
