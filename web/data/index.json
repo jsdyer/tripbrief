@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-29T17:08:33Z",
-  "source_generated_at": "2026-12-29T17:08:30Z",
+  "checked_at": "2026-12-29T18:09:07Z",
+  "source_generated_at": "2026-12-29T18:09:05Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -2076,7 +2076,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T17:08:58Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/saint-kitts-and-nevis"
@@ -2088,7 +2088,7 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-29T17:59:14Z",
       "change_type": "Editorial change",
       "update": "Editorial change",
       "url": "https://travel.gc.ca/destinations/saint-lucia"
@@ -2767,6 +2767,50 @@
     }
   ],
   "changes": [
+    {
+      "code": "KN",
+      "name": "Saint Kitts and Nevis",
+      "detected_at": "2026-12-29T18:09:07Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T17:08:58Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
+    {
+      "code": "LC",
+      "name": "Saint Lucia",
+      "detected_at": "2026-12-29T18:09:07Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T17:59:14Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      }
+    },
     {
       "code": "AG",
       "name": "Antigua and Barbuda",
