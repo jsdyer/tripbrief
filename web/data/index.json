@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2026-12-31T18:09:13Z",
-  "source_generated_at": "2026-12-31T18:09:11Z",
+  "checked_at": "2026-12-31T19:04:25Z",
+  "source_generated_at": "2026-12-31T19:04:23Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -576,9 +576,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2026-12-31T18:53:40Z",
       "change_type": "Regular text update",
-      "update": "Editorial change",
+      "update": "Natural disasters and climate section – removed information on Tropical Cyclone Yani",
       "url": "https://travel.gc.ca/destinations/cook-islands"
     },
     {
@@ -2652,9 +2652,9 @@
       "level": 0,
       "regional": false,
       "advisory": "Exercise normal security precautions",
-      "updated_at": "2026-12-29T19:25:12Z",
-      "change_type": "Editorial change",
-      "update": "Editorial change",
+      "updated_at": "2026-12-31T19:02:22Z",
+      "change_type": "Regular text update",
+      "update": "Laws and culture section – added information on the Connected Vehicle Security Act",
       "url": "https://travel.gc.ca/destinations/united-states"
     },
     {
@@ -2767,6 +2767,50 @@
     }
   ],
   "changes": [
+    {
+      "code": "CK",
+      "name": "Cook Islands",
+      "detected_at": "2026-12-31T19:04:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-31T18:53:40Z",
+        "update": "Natural disasters and climate section – removed information on Tropical Cyclone Yani",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "US",
+      "name": "United States",
+      "detected_at": "2026-12-31T19:04:25Z",
+      "kind": "updated",
+      "before": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-29T19:25:12Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 0,
+        "regional": false,
+        "advisory": "Exercise normal security precautions",
+        "updated_at": "2026-12-31T19:02:22Z",
+        "update": "Laws and culture section – added information on the Connected Vehicle Security Act",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "CU",
       "name": "Cuba",
