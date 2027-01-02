@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-02T04:08:49Z",
-  "source_generated_at": "2027-01-02T04:08:47Z",
+  "checked_at": "2027-01-02T05:10:04Z",
+  "source_generated_at": "2027-01-02T05:10:02Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -216,9 +216,9 @@
       "level": 2,
       "regional": false,
       "advisory": "Avoid non-essential travel",
-      "updated_at": "2026-12-21T16:48:41Z",
-      "change_type": "Editorial change",
-      "update": "Editorial change",
+      "updated_at": "2027-01-02T04:51:34Z",
+      "change_type": "Regular text update",
+      "update": "Safety and security section – added information on military activity in the Middle East",
       "url": "https://travel.gc.ca/destinations/bahrain"
     },
     {
@@ -2767,6 +2767,28 @@
     }
   ],
   "changes": [
+    {
+      "code": "BH",
+      "name": "Bahrain",
+      "detected_at": "2027-01-02T05:10:04Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2026-12-21T16:48:41Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2027-01-02T04:51:34Z",
+        "update": "Safety and security section – added information on military activity in the Middle East",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "AE",
       "name": "United Arab Emirates",
