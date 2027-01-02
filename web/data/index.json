@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-02T03:07:40Z",
-  "source_generated_at": "2027-01-02T03:07:37Z",
+  "checked_at": "2027-01-02T04:08:49Z",
+  "source_generated_at": "2027-01-02T04:08:47Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -1248,9 +1248,9 @@
       "level": 2,
       "regional": true,
       "advisory": "Avoid non-essential travel (with regional advisories)",
-      "updated_at": "2027-01-02T01:06:17Z",
-      "change_type": "National advisory added",
-      "update": "Risk level section – Avoid non-essential travel to Jordan due to ongoing military activity in the region",
+      "updated_at": "2027-01-02T03:36:36Z",
+      "change_type": "Regular text update",
+      "update": "Safety and security section – added information on military activity in the Middle East",
       "url": "https://travel.gc.ca/destinations/jordan"
     },
     {
@@ -1872,9 +1872,9 @@
       "level": 2,
       "regional": true,
       "advisory": "Avoid non-essential travel (with regional advisories)",
-      "updated_at": "2027-01-02T01:25:47Z",
-      "change_type": "National advisory added",
-      "update": "Risk level section – Avoid non-essential travel to Oman due to ongoing military activity in the region",
+      "updated_at": "2027-01-02T03:45:24Z",
+      "change_type": "Regular text update",
+      "update": "Safety and security section – added information on military activity in the Middle East",
       "url": "https://travel.gc.ca/destinations/oman"
     },
     {
@@ -2004,9 +2004,9 @@
       "level": 2,
       "regional": false,
       "advisory": "Avoid non-essential travel",
-      "updated_at": "2027-01-02T01:09:28Z",
-      "change_type": "National advisory increased",
-      "update": "Risk level – avoid non-essential travel to Qatar",
+      "updated_at": "2027-01-02T03:49:38Z",
+      "change_type": "Regular text update",
+      "update": "Safety and security section – added information on military activity in the Middle East",
       "url": "https://travel.gc.ca/destinations/qatar"
     },
     {
@@ -2628,9 +2628,9 @@
       "level": 2,
       "regional": false,
       "advisory": "Avoid non-essential travel",
-      "updated_at": "2027-01-02T01:23:44Z",
-      "change_type": "National advisory increased",
-      "update": "Risk level section – avoid non-essential travel to the United Arab Emirates",
+      "updated_at": "2027-01-02T03:59:05Z",
+      "change_type": "Regular text update",
+      "update": "Safety and security section – added information on military activity in the Middle East",
       "url": "https://travel.gc.ca/destinations/united-arab-emirates"
     },
     {
@@ -2767,6 +2767,94 @@
     }
   ],
   "changes": [
+    {
+      "code": "AE",
+      "name": "United Arab Emirates",
+      "detected_at": "2027-01-02T04:08:49Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2027-01-02T01:23:44Z",
+        "update": "Risk level section – avoid non-essential travel to the United Arab Emirates",
+        "change_type": "National advisory increased"
+      },
+      "after": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2027-01-02T03:59:05Z",
+        "update": "Safety and security section – added information on military activity in the Middle East",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "JO",
+      "name": "Jordan",
+      "detected_at": "2027-01-02T04:08:49Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2027-01-02T01:06:17Z",
+        "update": "Risk level section – Avoid non-essential travel to Jordan due to ongoing military activity in the region",
+        "change_type": "National advisory added"
+      },
+      "after": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2027-01-02T03:36:36Z",
+        "update": "Safety and security section – added information on military activity in the Middle East",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "OM",
+      "name": "Oman",
+      "detected_at": "2027-01-02T04:08:49Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2027-01-02T01:25:47Z",
+        "update": "Risk level section – Avoid non-essential travel to Oman due to ongoing military activity in the region",
+        "change_type": "National advisory added"
+      },
+      "after": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2027-01-02T03:45:24Z",
+        "update": "Safety and security section – added information on military activity in the Middle East",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "QA",
+      "name": "Qatar",
+      "detected_at": "2027-01-02T04:08:49Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2027-01-02T01:09:28Z",
+        "update": "Risk level – avoid non-essential travel to Qatar",
+        "change_type": "National advisory increased"
+      },
+      "after": {
+        "level": 2,
+        "regional": false,
+        "advisory": "Avoid non-essential travel",
+        "updated_at": "2027-01-02T03:49:38Z",
+        "update": "Safety and security section – added information on military activity in the Middle East",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "IL",
       "name": "Israel and Palestine",
