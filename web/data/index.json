@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "checked_at": "2027-01-02T06:05:36Z",
-  "source_generated_at": "2027-01-02T06:05:34Z",
+  "checked_at": "2027-01-02T07:06:23Z",
+  "source_generated_at": "2027-01-02T07:06:21Z",
   "source_url": "https://www.international.gc.ca/opendata/data/v2/countries",
   "baseline_at": "2026-11-25T05:34:48Z",
   "countries": [
@@ -1308,9 +1308,9 @@
       "level": 2,
       "regional": true,
       "advisory": "Avoid non-essential travel (with regional advisories)",
-      "updated_at": "2026-12-18T21:21:45Z",
-      "change_type": "Editorial change",
-      "update": "Editorial change",
+      "updated_at": "2027-01-02T06:16:55Z",
+      "change_type": "Regular text update",
+      "update": "Safety and security section – added information on military activity in the Middle East",
       "url": "https://travel.gc.ca/destinations/kuwait"
     },
     {
@@ -1356,9 +1356,9 @@
       "level": 3,
       "regional": false,
       "advisory": "Avoid all travel",
-      "updated_at": "2026-12-18T21:21:45Z",
+      "updated_at": "2027-01-02T06:34:40Z",
       "change_type": "Regular text update",
-      "update": "Editorial change",
+      "update": "Safety and security section – added information on military activity in the Middle East",
       "url": "https://travel.gc.ca/destinations/lebanon"
     },
     {
@@ -2767,6 +2767,50 @@
     }
   ],
   "changes": [
+    {
+      "code": "KW",
+      "name": "Kuwait",
+      "detected_at": "2027-01-02T07:06:23Z",
+      "kind": "updated",
+      "before": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Editorial change"
+      },
+      "after": {
+        "level": 2,
+        "regional": true,
+        "advisory": "Avoid non-essential travel (with regional advisories)",
+        "updated_at": "2027-01-02T06:16:55Z",
+        "update": "Safety and security section – added information on military activity in the Middle East",
+        "change_type": "Regular text update"
+      }
+    },
+    {
+      "code": "LB",
+      "name": "Lebanon",
+      "detected_at": "2027-01-02T07:06:23Z",
+      "kind": "updated",
+      "before": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2026-12-18T21:21:45Z",
+        "update": "Editorial change",
+        "change_type": "Regular text update"
+      },
+      "after": {
+        "level": 3,
+        "regional": false,
+        "advisory": "Avoid all travel",
+        "updated_at": "2027-01-02T06:34:40Z",
+        "update": "Safety and security section – added information on military activity in the Middle East",
+        "change_type": "Regular text update"
+      }
+    },
     {
       "code": "IQ",
       "name": "Iraq",
